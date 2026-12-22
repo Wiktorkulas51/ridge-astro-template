@@ -1,0 +1,23 @@
+{
+  "title": "Lokalna ekipa, która odbiera telefon",
+  "description": "Działamy w Rzeszowie od 2009 roku. Dziewięć osób, kierownik na każdej budowie i gwarancja na piśmie.",
+  "image": {
+    "src": "/images/demo/team.webp",
+    "alt": "Ekipa stojąca przy firmowym busie",
+    "placeholder": "Miejsce na zdjęcie, 4:5. Ekipa przed firmowym busem."
+  },
+  "stats": [
+    {
+      "value": "640",
+      "label": "dachów wykonanych lub naprawionych"
+    },
+    {
+      "value": "15 lat",
+      "label": "gwarancji na robociznę"
+    },
+    {
+      "value": "48 h",
+      "label": "na pisemną wycenę"
+    }
+  ]
+}

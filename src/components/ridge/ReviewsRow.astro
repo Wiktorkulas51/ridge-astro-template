@@ -1,0 +1,44 @@
+---
+// Opinie jak wpisy z wizytówki: miejscowość i usługa przy imieniu, bo odbiorca szuka sąsiada
+// z podobnym dachem. Średnia ocena jest pierwszą kartą siatki,
+// więc pięć opinii wypełnia trzy kolumny bez pustego pola.
+// Why: the reviews were text only, so the score card opens with a photo of the crew under its roof-pitch edge.
+import { getContent } from '@data';
+import { getLocale } from '@/i18n/config';
+import RidgeIcon from './RidgeIcon.astro';
+import { keepShortWords } from '@utils/typography';
+
+const locale = getLocale(Astro);
+const { home } = getContent(locale);
+const reviews = home.testimonials;
+---
+
+<section class="rg-reviews" id="reviews">
+  <div class="rg-wrap">
+    <div class="rg-reviews__head">
+      <h2 class="rg-h2">{keepShortWords(reviews.title)}</h2>
+      <span class="rg-flashing" aria-hidden="true"></span>
+    </div>
+    <ul class="rg-reviews__list">
+      <li class="rg-reviews__score">
+        <img class="rg-reviews__crew" src={reviews.photo.src} alt={reviews.photo.alt} width="1536" height="1024" loading="lazy" decoding="async" />
+        <span class="rg-display rg-num">{reviews.score}</span>
+        <span class="rg-stars">{[0, 1, 2, 3, 4].map(() => <RidgeIcon name="star" size={18} />)}</span>
+        <span class="rg-reviews__count">{reviews.count} {reviews.sourceLabel}</span>
+      </li>
+      {reviews.items.map((item) => (
+        <li class="rg-review">
+          <span class="rg-stars" role="img" aria-label={`${item.rating}/5`}>
+            {Array.from({ length: item.rating }, () => <RidgeIcon name="star" size={14} />)}
+          </span>
+          <p class="rg-review__text">{keepShortWords(item.text)}</p>
+          <div class="rg-review__foot">
+            <p class="rg-review__name">{item.name}</p>
+            <p class="rg-review__meta"><RidgeIcon name="pin" size={14} />{item.town}, {item.date}</p>
+            <p class="rg-review__service">{item.service}</p>
+          </div>
+        </li>
+      ))}
+    </ul>
+  </div>
+</section>

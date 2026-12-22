@@ -1,0 +1,47 @@
+---
+// Realizacje jako karty zleceń: zdjęcie ze skośnym dołem, miejscowość i rok, a pod spodem te same
+// pola co w wycenie (materiał, powierzchnia, czas). Pierwsza karta jest szeroka, żeby siatka miała rytm.
+import { keepShortWords } from '@utils/typography';
+
+interface Project {
+  town: string;
+  title: string;
+  scope: string;
+  material: string;
+  area: string;
+  duration: string;
+  year: string;
+  image: { src: string; alt: string };
+}
+
+interface Props {
+  items: Project[];
+  labels: { material: string; area: string; duration: string };
+}
+
+const { items, labels } = Astro.props;
+---
+
+<section class="rg-cards">
+  <div class="rg-wrap">
+    <ul class="rg-cards__grid">
+      {items.map((item) => (
+        <li class="rg-card">
+          <div class="rg-card__media">
+            <img src={item.image.src} alt={item.image.alt} width="1536" height="1024" loading="lazy" decoding="async" />
+          </div>
+          <div class="rg-card__body">
+            <p class="rg-card__place">{item.town}, {item.year}</p>
+            <h2 class="rg-h3">{item.title}</h2>
+            <p class="rg-card__scope">{keepShortWords(item.scope)}</p>
+            <dl class="rg-card__facts">
+              <div><dt>{labels.material}</dt><dd>{item.material}</dd></div>
+              <div><dt>{labels.area}</dt><dd class="rg-num">{item.area}</dd></div>
+              <div><dt>{labels.duration}</dt><dd>{item.duration}</dd></div>
+            </dl>
+          </div>
+        </li>
+      ))}
+    </ul>
+  </div>
+</section>

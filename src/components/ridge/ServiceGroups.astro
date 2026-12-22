@@ -1,0 +1,65 @@
+---
+// Katalog usług: trzy działy jako szerokie wiersze. Zdjęcie zmienia stronę co wiersz, a przy dziale
+// stoją usługi ze strony głównej z cenami od, więc odbiorca od razu widzi, gdzie trafi jego dach.
+import { getContent } from '@data';
+import { getLocale } from '@/i18n/config';
+import { routePath } from '@/i18n/routes';
+import RidgeIcon from './RidgeIcon.astro';
+import { keepShortWords } from '@utils/typography';
+
+const locale = getLocale(Astro);
+const content = getContent(locale);
+const { home, servicesPage } = content;
+const groups = (['service-one', 'service-two', 'service-three'] as const).map((id, index) => {
+  const page = content[
+    id === 'service-one' ? 'servicesServiceOnePage' : id === 'service-two' ? 'servicesServiceTwoPage' : 'servicesServiceThreePage'
+  ];
+  const href = routePath(id, locale);
+  return {
+    href,
+    name: page.label,
+    body: servicesPage.sections[index]?.body ?? page.hero.lead,
+    image: page.hero.image,
+    facts: page.hero.facts.slice(0, 2),
+    items: home.services.items.filter((item) => item.href === href),
+  };
+});
+---
+
+<section class="rg-groups">
+  <div class="rg-wrap">
+    {servicesPage.intro && <p class="rg-lead rg-groups__intro">{keepShortWords(servicesPage.intro)}</p>}
+    <ol class="rg-groups__list">
+      {groups.map((group) => (
+        <li class="rg-group">
+          <a class="rg-group__media" href={group.href} tabindex="-1" aria-hidden="true">
+            <img src={group.image.src} alt="" width="1536" height="1024" loading="lazy" decoding="async" />
+          </a>
+          <div class="rg-group__body">
+            <h2 class="rg-h2 rg-group__title"><a href={group.href}>{group.name}</a></h2>
+            <p class="rg-group__text">{keepShortWords(group.body)}</p>
+            {group.items.length > 0 && (
+              <ul class="rg-group__items">
+                {group.items.map((item) => (
+                  <li>
+                    <span>{item.name}</span>
+                    <span class="rg-num">{item.priceFrom}</span>
+                  </li>
+                ))}
+              </ul>
+            )}
+            <dl class="rg-facts rg-group__facts">
+              {group.facts.map((fact) => (
+                <div><dt>{fact.label}</dt><dd>{fact.value}</dd></div>
+              ))}
+            </dl>
+            <a class="rg-btn rg-btn--ghost rg-btn--light rg-group__more" href={group.href}>
+              {group.name}
+              <span class="rg-btn__icon"><RidgeIcon name="arrow" size={18} /></span>
+            </a>
+          </div>
+        </li>
+      ))}
+    </ol>
+  </div>
+</section>

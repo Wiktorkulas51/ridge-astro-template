@@ -1,0 +1,20 @@
+/* Common navigation, mobile drawer and menu states.
+   Drawer animations: "kinetic deck" - layers slide in like a deck of cards,
+   links break up with stagger, hamburger morphs into X.
+   System: czysty CSS transitions + klasy is-open (bez GSAP). */
+
+@layer components {
+  :root {
+    --ui-nav-anim-dur: 460ms;
+    --ui-nav-anim-dur-fast: 240ms;
+    /* Easing z referencyjnej animacji (Gsap "main" 0.65, 0.01, 0.05, 0.99):
+       a decisive start and a long deceleration, the nature of a deck of cards*/
+    --ui-nav-anim-ease: cubic-bezier(0.65, 0.01, 0.05, 0.99);
+    /* Deck Layers (Curtain) Delays*/
+    --ui-nav-anim-lag: 80ms;
+    /* Base content delay: the curtains should close before the links go live,
+       as in the reference (arrival track <- panels <- content only)*/
+    --ui-nav-anim-content-lag: 300ms;
+    --ui-nav-anim-stagger: 45ms;
+  }
+}

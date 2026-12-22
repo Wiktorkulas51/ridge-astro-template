@@ -1,0 +1,93 @@
+{
+  "seo": {
+    "title": "Roofing Projects in the Podkarpackie Region | Ridge Roofing",
+    "description": "See recent roof, gutter and roof window jobs in the Podkarpackie region, with the scope, material, roof area and time on site for each job we completed."
+  },
+  "label": "Work",
+  "heroImage": {
+    "alt": "Finished roof on a family house in the Podkarpackie region"
+  },
+  "tagline": "Work",
+  "title": "Recent jobs, with the scope and time they took.",
+  "lead": "A selection of jobs from the last two years. Each one shows the town, the area, the material and how long the crew was on site.",
+  "sections": [
+    {
+      "heading": "What we show",
+      "body": "Jobs from the last two years, with the scope, area and duration as written in the quote."
+    },
+    {
+      "heading": "Client privacy",
+      "body": "We show the town but never the street address, to protect the privacy of the homeowners."
+    },
+    {
+      "heading": "What next",
+      "body": "Want a similar roof? Describe your job and we will reply with a quote within 48 hours."
+    }
+  ],
+  "cta": {
+    "label": "Free quote",
+    "href": "/contact/"
+  },
+  "items": [
+    {
+      "town": "Tyczyn",
+      "title": "A new house with an anthracite tile roof on a hipped roof.",
+      "scope": "Full hipped roof on a new house, flashings at the chimney and one roof window.",
+      "material": "Anthracite roof tiles",
+      "area": "210 m²",
+      "duration": "6 days",
+      "year": "2025",
+      "image": { "src": "/images/demo/project-tyczyn.webp", "alt": "New house with an anthracite hipped tile roof in Tyczyn" }
+    },
+    {
+      "town": "Łańcut",
+      "title": "A new low roof in graphite metal tiles on a house from the 1980s.",
+      "scope": "New battens and graphite metal roof tiles, with flashings along the eaves and gables.",
+      "material": "Graphite metal roof tiles",
+      "area": "165 m²",
+      "duration": "4 days",
+      "year": "2025",
+      "image": { "src": "/images/demo/project-lancut.webp", "alt": "Boxy 1980s house with a new low graphite metal tile roof in Łańcut" }
+    },
+    {
+      "town": "Krosno",
+      "title": "New brick-red clay tile roof with two roof windows.",
+      "scope": "Full roof in brick-red clay tiles, with flashings and two roof windows fitted.",
+      "material": "Brick-red clay tiles, roof windows",
+      "area": "160 m²",
+      "duration": "6 days",
+      "year": "2026",
+      "image": { "src": "/images/demo/project-krosno.webp", "alt": "House with a brick-red clay tile roof and two roof windows in Krosno" }
+    },
+    {
+      "town": "Dębica",
+      "title": "Graphite standing seam metal on a modern single-storey house.",
+      "scope": "Graphite standing seam metal laid across the whole roof, with new flashings at the walls and ridge.",
+      "material": "Graphite standing seam metal",
+      "area": "190 m²",
+      "duration": "5 days",
+      "year": "2026",
+      "image": { "src": "/images/demo/project-debica.webp", "alt": "Modern single-storey house with a graphite standing seam metal roof in Dębica" }
+    },
+    {
+      "town": "Strzyżów",
+      "title": "New roof in brick-red clay tiles.",
+      "scope": "Clay tiles laid on battens, cut and fitted at the edges with new flashings.",
+      "material": "Brick-red clay tiles",
+      "area": "32 m²",
+      "duration": "3 days",
+      "year": "2025",
+      "image": { "src": "/images/demo/project-strzyzow.webp", "alt": "House with brick-red clay roof tiles in Strzyżów" }
+    },
+    {
+      "town": "Jasło",
+      "title": "Graphite standing seam metal on a pitched roof.",
+      "scope": "Graphite standing seam metal fitted across both roof slopes, with flashings at the ridge and eaves.",
+      "material": "Graphite standing seam metal",
+      "area": "95 m²",
+      "duration": "3 days",
+      "year": "2025",
+      "image": { "src": "/images/demo/project-jaslo.webp", "alt": "House with graphite standing seam metal roof in Jasło" }
+    }
+  ]
+}

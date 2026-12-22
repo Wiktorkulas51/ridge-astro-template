@@ -1,0 +1,173 @@
+/* Ridge: hero strony głównej. */
+.rg-hero {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  isolation: isolate;
+}
+
+.rg-hero__grid {
+  position: relative;
+  z-index: 2;
+  order: 1;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 1.75rem;
+  padding-top: clamp(2.5rem, 2rem + 3vw, 4.5rem);
+  padding-bottom: 2.75rem;
+}
+
+.rg-hero__title {
+  max-width: 11ch;
+}
+
+.rg-hero__sub {
+  display: grid;
+  gap: 1.75rem;
+}
+
+.rg-hero__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.rg-hero__score {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin: 0;
+  font-weight: 750;
+  font-size: 1.125rem;
+}
+
+.rg-hero__count {
+  margin: 0.1rem 0 0;
+  color: var(--rg-on-slate-soft);
+  font-size: 0.92rem;
+}
+
+/* Telefon i tablet: zdjęcie pod tekstem, ze skosem u góry. */
+.rg-hero__media {
+  position: relative;
+  z-index: 1;
+  order: 2;
+  aspect-ratio: 4 / 3;
+  clip-path: polygon(0 var(--rg-cut), 100% 0, 100% 100%, 0 100%);
+}
+
+.rg-hero__media img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 55% 42%;
+}
+
+.rg-hero__tags {
+  position: absolute;
+  left: var(--rg-gutter);
+  bottom: 1.25rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.rg-hero__tags .rg-tag:nth-child(n + 3) {
+  display: none;
+}
+
+.rg-hero__flashing {
+  display: none;
+}
+
+@media (min-width: 640px) {
+  .rg-hero__tags .rg-tag:nth-child(n + 3) {
+    display: inline-flex;
+  }
+
+  .rg-hero__media {
+    aspect-ratio: 16 / 9;
+  }
+}
+
+@media (min-width: 1200px) {
+  .rg-hero {
+    display: block;
+    min-height: clamp(40rem, calc(100svh - 4.75rem), 54rem);
+  }
+
+  /* Zdjęcie od skosu do prawej krawędzi, miedziany pas wzdłuż cięcia. */
+  .rg-hero .rg-hero__media {
+    position: absolute;
+    inset: 0 0 0 auto;
+    width: 58%;
+    aspect-ratio: auto;
+    clip-path: polygon(30% 0, 100% 0, 100% 100%, 0 100%);
+  }
+
+  .rg-hero .rg-hero__media img {
+    object-position: 50% 52%;
+  }
+
+  .rg-hero .rg-hero__flashing {
+    display: block;
+    position: absolute;
+    z-index: 1;
+    inset: 0 0 0 auto;
+    width: 58%;
+    pointer-events: none;
+    background: var(--rg-copper);
+    clip-path: polygon(30% 0, calc(30% + 8px) 0, 8px 100%, 0 100%);
+    transform: translateX(-20px);
+  }
+
+  .rg-hero .rg-hero__grid {
+    grid-template-columns: minmax(0, 32rem);
+    align-content: center;
+    min-height: inherit;
+    padding-block: 4rem calc(var(--rg-cut) + 3rem);
+  }
+
+  .rg-hero .rg-hero__tags {
+    left: 15%;
+    bottom: calc(var(--rg-cut) + 1.5rem);
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  /* Dolna krawędź hero to ta sama połać: wznosi się w prawo. */
+  .rg-hero {
+    clip-path: polygon(0 0, 100% 0, 100% calc(100% - var(--rg-cut)), 0 100%);
+  }
+
+}
+
+/* Na szerokim ekranie tekst ma zapas, więc zdjęcie dostaje więcej miejsca. */
+@media (min-width: 1440px) {
+  .rg-hero .rg-hero__media,
+  .rg-hero .rg-hero__flashing {
+    width: 62%;
+  }
+}
+
+
+/* Kalkulator jest głównym argumentem sprzedażowym, więc hero prowadzi do niego trzecią, cichszą drogą. */
+.rg-hero__estimate {
+  justify-self: start;
+  margin-top: -0.5rem;
+}
+
+.rg-hero__estimate-icon {
+  display: inline-grid;
+  transform: rotate(90deg);
+  transition: transform var(--rg-dur) var(--rg-ease);
+}
+
+.rg-hero__estimate:hover .rg-hero__estimate-icon {
+  transform: rotate(90deg) translateX(3px);
+}

@@ -1,0 +1,75 @@
+---
+// Treść strony usługi: opis obok zakresu prac, tabela materiałów z trwałością, ceną i czasem
+// (odbiorca porównuje pokrycia przed rozmową), na końcu pytania. Pytania to natywne details,
+// więc działają bez skryptu i z klawiatury.
+import RidgeIcon from './RidgeIcon.astro';
+import { keepShortWords } from '@utils/typography';
+
+interface Props {
+  page: {
+    intro: string[];
+    scope: { title: string; items: string[] };
+    materialsTable: { title: string; columns: string[]; rows: string[][] };
+    faq: { title: string; items: { question: string; answer: string }[] };
+  };
+}
+
+const { page } = Astro.props;
+const { intro, scope, materialsTable: table, faq } = page;
+---
+
+<section class="rg-detail">
+  <div class="rg-wrap rg-detail__grid">
+    <div class="rg-detail__intro">
+      {intro.map((paragraph, index) => <p class:list={{ 'rg-detail__first': index === 0 }}>{keepShortWords(paragraph)}</p>)}
+    </div>
+    <div class="rg-detail__scope">
+      <h2 class="rg-h3">{scope.title}</h2>
+      <ul>
+        {scope.items.map((item) => (
+          <li>
+            <span class="rg-detail__check"><RidgeIcon name="check" size={16} /></span>
+            {keepShortWords(item)}
+          </li>
+        ))}
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="rg-materials">
+  <div class="rg-wrap">
+    <h2 class="rg-h2 rg-materials__title">{keepShortWords(table.title)}</h2>
+    <div class="rg-materials__scroll" tabindex="0" role="region" aria-label={table.title}>
+      <table class="rg-materials__table">
+        <thead>
+          <tr>{table.columns.map((column) => <th scope="col">{column}</th>)}</tr>
+        </thead>
+        <tbody>
+          {table.rows.map((row) => (
+            <tr>
+              {row.map((cell, index) => (index === 0 ? <th scope="row">{cell}</th> : <td class="rg-num">{cell}</td>))}
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section class="rg-faq">
+  <div class="rg-wrap rg-faq__grid">
+    <h2 class="rg-h2">{keepShortWords(faq.title)}</h2>
+    <div class="rg-faq__list">
+      {faq.items.map((item) => (
+        <details class="rg-faq__item">
+          <summary>
+            <span>{item.question}</span>
+            <span class="rg-faq__icon" aria-hidden="true"><RidgeIcon name="chevron" size={18} /></span>
+          </summary>
+          <p>{keepShortWords(item.answer)}</p>
+        </details>
+      ))}
+    </div>
+  </div>
+</section>

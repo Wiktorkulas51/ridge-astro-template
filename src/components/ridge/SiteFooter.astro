@@ -1,0 +1,53 @@
+---
+// Stopka zaczyna się linią dachów podkarpackiej ulicy: dwuspady o różnym spadku i jeden pulpit.
+// Najwyższy dach ma miedzianą obróbkę, tę samą co skos w hero, więc strona kończy się dachem, nie napisem.
+import { getContent } from '@data';
+import { getLocale } from '@/i18n/config';
+import { routePath } from '@/i18n/routes';
+import Wordmark from './Wordmark.astro';
+
+const locale = getLocale(Astro);
+const { footer, company } = getContent(locale);
+const year = new Date().getFullYear();
+const phoneHref = `tel:${company.phone.replace(/[^\d+]/g, '')}`;
+---
+
+<footer class="rg-footer">
+  <svg class="rg-footer__roofs" viewBox="0 0 1440 120" aria-hidden="true" focusable="false">
+    <path
+      class="rg-footer__roofs-fill"
+      d="M0 120 V92 H36 L150 34 L264 92 H292 L360 58 L428 92 H452 L600 8 L748 92 H776 L936 48 V92 H968 L1064 42 L1160 92 H1186 L1246 64 L1306 92 H1330 L1440 36 V120 Z"
+    />
+    <path class="rg-footer__roofs-copper" d="M452 92 L600 8 L748 92" />
+  </svg>
+  <div class="rg-footer__body">
+  <div class="rg-wrap rg-footer__grid">
+    <div class="rg-footer__brand">
+      <a class="rg-header__logo" href={routePath('home', locale)} aria-label={company.name}><Wordmark /></a>
+      <p>{footer.about}</p>
+      <p class="rg-footer__contact">
+        <a href={phoneHref} class="rg-num">{company.phone}</a>
+        <a href={`mailto:${company.email}`}>{company.email}</a>
+        <span>{company.address}, {company.zipCode} {company.city}</span>
+      </p>
+    </div>
+    {footer.columns.map((column) => (
+      <nav class="rg-footer__col" aria-label={column.title}>
+        <p class="rg-footer__title">{column.title}</p>
+        <ul>
+          {column.links.map((link) => (
+            <li><a href={link.href}>{link.label}</a></li>
+          ))}
+        </ul>
+      </nav>
+    ))}
+  </div>
+  <div class="rg-wrap rg-footer__bottom">
+    <p>© {year} {company.fullName.replace(/.$/, '')}. {footer.copyrightText}</p>
+    <p class="rg-footer__demo">{company.demoNotice}</p>
+    <p>
+      {footer.attribution.prefix} <a href={footer.attribution.href}>{footer.attribution.linkLabel}</a>
+    </p>
+  </div>
+  </div>
+</footer>

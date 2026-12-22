@@ -1,0 +1,92 @@
+{
+  "seo": {
+    "title": "Wymiana pokrycia dachu",
+    "description": "Nowe dachy i wymiana pokrycia w Rzeszowie i na Podkarpaciu. Pisemna wycena w 48 h i gwarancja 15 lat na robociznę."
+  },
+  "label": "Wymiana pokrycia",
+  "heroImage": {
+    "alt": "Nowy dach z dachówki ceramicznej na domu jednorodzinnym",
+    "note": "Dachówka, blachodachówka lub blacha na rąbek"
+  },
+  "tagline": "Usługi, wymiana pokrycia",
+  "title": "Wymiana pokrycia dachu w Rzeszowie i na Podkarpaciu.",
+  "lead": "Nowe dachy i pełne wymiany z pisemną wyceną, gwarancją 15 lat na robociznę i ekipą z Rzeszowa.",
+  "sections": [
+    {
+      "heading": "Krok po kroku",
+      "body": "Zaczynamy od oględzin i pomiaru. Potem zdejmujemy stare pokrycie, sprawdzamy łaty i więźbę, układamy membranę oraz montujemy nowe łaty i pokrycie. Obróbki przy kominie i kalenicy robimy od razu, a nie zostawiamy na później."
+    },
+    {
+      "heading": "Dlaczego wymiana, a nie łatanie",
+      "body": "Dach po trzydziestu latach ma często zmęczone łaty i membranę, których nie widać z dołu. Łatanie zostawia to ryzyko. Wymiana daje gwarancję na całą połać."
+    },
+    {
+      "heading": "Cena bez ukrytych kosztów",
+      "body": "W wycenie są zakres, materiał i robocizna. Jeśli po zdjęciu starego dachu okaże się, że trzeba wymienić zgniłą krokiew, pokazujemy to na zdjęciach i dopisujemy koszt dopiero po Państwa pisemnej zgodzie."
+    }
+  ],
+  "cta": {
+    "label": "Umów oględziny",
+    "href": "/contact/"
+  },
+  "hero": {
+    "title": "Nowy dach od podstaw",
+    "lead": "Zdejmujemy stare pokrycie, sprawdzamy więźbę i kładziemy nowy dach z membraną, łatami i obróbkami blacharskimi.",
+    "image": {
+      "src": "/images/demo/service-tile.webp",
+      "alt": "Dachówka ceramiczna na nowym dachu"
+    },
+    "facts": [
+      { "label": "Czas realizacji", "value": "5 do 10 dni roboczych" },
+      { "label": "Cena od", "value": "180 zł/m² z robocizną" },
+      { "label": "Gwarancja", "value": "15 lat" }
+    ]
+  },
+  "intro": [
+    "Wymieniamy pokrycia dachów w Rzeszowie i okolicy, od domów z lat 70. po nowe budynki. Pracujemy na dachówce ceramicznej i betonowej, blachodachówce oraz blasze na rąbek.",
+    "Każdą wymianę zaczynamy od oględzin i pomiaru. Otrzymują Państwo pisemną wycenę w ciągu 48 godzin, a po odbiorze gwarancję na robociznę na 15 lat na piśmie."
+  ],
+  "materialsTable": {
+    "title": "Materiały na wymianę pokrycia",
+    "columns": ["Materiał", "Trwałość", "Cena od", "Czas realizacji"],
+    "rows": [
+      ["Dachówka ceramiczna", "ponad 50 lat", "180 zł/m²", "5 do 10 dni"],
+      ["Dachówka betonowa", "40 do 50 lat", "160 zł/m²", "5 do 10 dni"],
+      ["Blachodachówka", "30 do 40 lat", "150 zł/m²", "3 do 6 dni"],
+      ["Blacha na rąbek", "40 lat i więcej", "210 zł/m²", "5 do 8 dni"],
+      ["Papa termozgrzewalna (dachy płaskie)", "20 do 25 lat", "120 zł/m²", "2 do 4 dni"]
+    ]
+  },
+  "scope": {
+    "title": "Co obejmuje zlecenie",
+    "items": [
+      "Demontaż i wywóz starego pokrycia",
+      "Przegląd więźby i wymiana uszkodzonych elementów",
+      "Membrana wstępnego krycia z prawidłowymi zakładami",
+      "Łaty, kontrłaty i wentylacja pod pokryciem",
+      "Nowe pokrycie wraz z kalenicami i okapami",
+      "Obróbki przy kominach i lukarnach, sprzątanie i przekazanie gwarancji na piśmie"
+    ]
+  },
+  "faq": {
+    "title": "Najczęstsze pytania",
+    "items": [
+      {
+        "question": "Ile trwa wymiana dachu?",
+        "answer": "Dom jednorodzinny z około 150 do 200 m² połaci zajmuje zwykle 5 do 10 dni roboczych, zależnie od materiału i pogody. Termin jest zapisany w wycenie."
+      },
+      {
+        "question": "Czy trzeba wyprowadzić się na czas prac?",
+        "answer": "Nie. Ekipa pracuje na dachu, a w pomieszczeniach pod dachem wszystko zakrywamy folią. Głośne prace odbywają się w godzinach od 7:00 do 17:00."
+      },
+      {
+        "question": "Czy wymiana wymaga zgłoszenia lub pozwolenia?",
+        "answer": "Zwykła wymiana pokrycia zazwyczaj nie wymaga pozwolenia, o ile nie zmieniamy konstrukcji ani wyglądu budynku. W razie wątpliwości sprawdzamy to przed rozpoczęciem prac i mówimy wprost."
+      },
+      {
+        "question": "Co z gwarancją, jeśli dach przecieka po kilku latach?",
+        "answer": "Dajemy 15 lat gwarancji na robociznę na piśmie i bezpłatnie usuwamy wady wykonawcze. Na materiał obowiązuje gwarancja producenta."
+      }
+    ]
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "seo": {
+    "title": "Contact Ridge Roofing | Written Roof Quote in 48 Hours",
+    "description": "Call or write to Ridge Roofing about your roof. We reply within one working day, and the written quote follows within 48 hours of the inspection."
+  },
+  "label": "Contact",
+  "heroImage": {
+    "alt": "Ridge Roofing crew next to a company van"
+  },
+  "contactCard": {
+    "title": "Talk to us directly",
+    "phone": "Phone",
+    "email": "Email",
+    "hours": "Opening hours",
+    "address": "Address"
+  },
+  "tagline": "Contact",
+  "title": "Describe the roof and we will quote it in writing.",
+  "lead": "Write a short note about what is happening with the roof, or call us. We reply within one working day.",
+  "sections": [
+    {
+      "heading": "What to include",
+      "body": "Your address or town, the type of roof and its material if you know it, and photos if you have them. That is enough for us to plan the inspection."
+    },
+    {
+      "heading": "What happens next",
+      "body": "We call back within one working day and agree on the inspection date. The written quote follows within 48 hours of the visit."
+    }
+  ],
+  "inspection": {
+    "title": "The inspection",
+    "text": "We come to you in Rzeszów and within 60 km. We check the roof, then present the scope of work on paper."
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "title": "A roof built for 50 winters",
+  "description": "We replace and repair roofs in Rzeszów and across the Podkarpackie region, with a written quote before any work starts.",
+  "primaryCta": {
+    "label": "Free quote",
+    "href": "/contact/"
+  },
+  "secondaryCta": {
+    "label": "See our work",
+    "href": "/work/"
+  },
+  "rating": {
+    "score": "4.9",
+    "label": "average rating from 127 reviews"
+  },
+  "image": {
+    "src": "/images/demo/hero-roofers.webp",
+    "alt": "Roofers working on a family house",
+    "placeholder": "Photo slot, 4:5. Roofers at work on a family house."
+  },
+  "imageNote": "Replacement, repairs, gutters and roof windows"
+}

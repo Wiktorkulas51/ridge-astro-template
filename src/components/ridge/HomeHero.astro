@@ -1,0 +1,69 @@
+---
+// Hero dzieli ekran skosem dachu: hasło stoi na łupku, zdjęcie dekarzy jest przycięte krawędzią
+// wznoszącą się w prawo jak połać, a wzdłuż cięcia biegnie miedziany pas jak obróbka blacharska.
+// Etykiety leżą w dolnej części zdjęcia, na stosach dachówek, z dala od twarzy.
+import { getContent } from '@data';
+import { getLocale } from '@/i18n/config';
+import RidgeIcon from './RidgeIcon.astro';
+import { keepShortWords } from '@utils/typography';
+
+const locale = getLocale(Astro);
+const { home } = getContent(locale);
+const hero = home.hero;
+const tagIcons = ['shield', 'clock', 'pin'] as const;
+---
+
+<section class="rg-hero rg-on-slate" data-rg-hero>
+  <div class="rg-hero__media">
+    <img
+      src={hero.image.src}
+      alt={hero.image.alt}
+      width="1024"
+      height="1536"
+      fetchpriority="high"
+      decoding="async"
+    />
+    <ul class="rg-hero__tags">
+      {hero.tags.map((tag, index) => (
+        <li class="rg-tag">
+          <span class="rg-tag__icon"><RidgeIcon name={tagIcons[index % tagIcons.length]} size={15} /></span>
+          {tag.label}
+        </li>
+      ))}
+    </ul>
+  </div>
+  <span class="rg-hero__flashing" aria-hidden="true"></span>
+
+  <div class="rg-wrap rg-hero__grid">
+    <h1 class="rg-h1 rg-hero__title">{keepShortWords(hero.title)}</h1>
+    <div class="rg-hero__sub">
+      <p class="rg-lead rg-hero__lead">{keepShortWords(hero.lead)}</p>
+      <div class="rg-hero__actions">
+        <a class="rg-btn" href={hero.primaryCta.href}>
+          {hero.primaryCta.label}
+          <span class="rg-btn__icon"><RidgeIcon name="arrow" size={18} /></span>
+        </a>
+        <a class="rg-btn rg-btn--ghost" href={hero.secondaryCta.href}>
+          <RidgeIcon name="phone" size={18} />
+          {hero.secondaryCta.label}
+        </a>
+      </div>
+      {hero.estimateLink && (
+        <a class="rg-link rg-hero__estimate" href={hero.estimateLink.href}>
+          {hero.estimateLink.label}
+          <span class="rg-hero__estimate-icon"><RidgeIcon name="arrow" size={16} /></span>
+        </a>
+      )}
+    </div>
+    <div class="rg-hero__rating rg-rating">
+      <div>
+        <p class="rg-hero__score">
+          <span class="rg-num">{hero.rating.score}</span>
+          <span class="rg-stars">{[0, 1, 2, 3, 4].map(() => <RidgeIcon name="star" size={15} />)}</span>
+        </p>
+        <p class="rg-hero__count">{hero.rating.count} {hero.rating.label}</p>
+      </div>
+    </div>
+  </div>
+</section>
+

@@ -1,0 +1,321 @@
+/* Ridge: tokeny i wspólne klocki. Język kształtu to połać dachu: każdy skos wznosi się w prawo,
+   a sekcje na łupku otwiera kalenica (płaski szczyt). */
+:root {
+  --rg-slate: #2b3138;
+  --rg-slate-deep: #20252b;
+  --rg-slate-raised: #363e47;
+  --rg-copper: #b8693d;
+  --rg-copper-ink: #a35a32;
+  --rg-copper-dark: #8a4a27;
+  --rg-copper-light: #d08a5e;
+  --rg-bg: #f5f3ef;
+  --rg-paper: #fbfaf7;
+  --rg-ink: #1e2328;
+  --rg-ink-soft: #565d65;
+  --rg-line: #ddd7cd;
+  --rg-band: #ebe6de;
+  --rg-on-slate: #f5f3ef;
+  --rg-on-slate-soft: #b9c0c7;
+  --rg-on-slate-line: rgb(245 243 239 / 0.14);
+  --rg-star: #e0a43a;
+
+  --rg-font-display: 'Bebas Neue', 'Arial Narrow', sans-serif;
+  --rg-font-body: 'Manrope Variable', 'Manrope', sans-serif;
+
+  /* Wysokość skosu sekcji: ta sama proporcja na każdej krawędzi. */
+  --rg-cut: clamp(2.25rem, 5.5vw, 5.5rem);
+  --rg-radius: 6px;
+  --rg-radius-lg: 10px;
+  --rg-ease: cubic-bezier(0.16, 0.84, 0.24, 1);
+  --rg-dur: 260ms;
+  --rg-gutter: clamp(1.25rem, 0.6rem + 3vw, 3.5rem);
+  --rg-section: clamp(4.5rem, 3rem + 6vw, 8.5rem);
+
+  /* Tokeny Ridgea wskazują na paletę Ridge, więc odziedziczone komponenty (formularz, prawne) dostają miedź i łupek. */
+  --color-brand-primary: var(--rg-copper-ink);
+  --color-brand-accent: var(--rg-copper);
+  --color-brand-dark: var(--rg-slate);
+  --color-brand-light: var(--rg-bg);
+  --color-brand-cream: var(--rg-paper);
+}
+
+html {
+  scroll-padding-top: 5.5rem;
+}
+
+body {
+  font-synthesis-weight: none;
+  background: var(--rg-bg);
+  color: var(--rg-ink);
+  font-family: var(--rg-font-body);
+}
+
+::selection {
+  background: var(--rg-copper);
+  color: #fff;
+}
+
+:focus-visible {
+  outline: 2px solid var(--rg-copper);
+  outline-offset: 3px;
+}
+
+.rg-wrap {
+  width: 100%;
+  max-width: 86rem;
+  margin-inline: auto;
+  padding-inline: var(--rg-gutter);
+}
+
+/* Typografia */
+.rg-h1,
+.rg-h2,
+.rg-display {
+  font-family: var(--rg-font-display);
+  font-weight: 400;
+  text-transform: uppercase;
+  letter-spacing: 0.006em;
+  text-wrap: balance;
+  margin: 0;
+}
+
+.rg-h1 {
+  font-size: clamp(3.4rem, 1.3rem + 5vw, 6.6rem);
+  line-height: 0.96;
+}
+
+.rg-h2 {
+  font-size: clamp(2.7rem, 1.7rem + 3.4vw, 5rem);
+  line-height: 1;
+}
+
+.rg-h3 {
+  font-family: var(--rg-font-body);
+  font-size: clamp(1.15rem, 1.05rem + 0.4vw, 1.35rem);
+  font-weight: 700;
+  line-height: 1.25;
+  letter-spacing: -0.01em;
+  margin: 0;
+}
+
+.rg-lead {
+  font-size: clamp(1.05rem, 0.98rem + 0.35vw, 1.25rem);
+  line-height: 1.6;
+  color: var(--rg-ink-soft);
+  max-width: 38rem;
+  margin: 0;
+  text-wrap: pretty;
+}
+
+.rg-num {
+  font-variant-numeric: tabular-nums;
+}
+
+.rg-on-slate {
+  background: var(--rg-slate);
+  color: var(--rg-on-slate);
+}
+
+.rg-on-slate .rg-lead {
+  color: var(--rg-on-slate-soft);
+}
+
+/* Przycisk: pełny kształt z okrągłą strzałką na końcu, jeden język ruchu na całej stronie. */
+.rg-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.85rem;
+  min-height: 3.25rem;
+  padding: 0.4rem 0.4rem 0.4rem 1.4rem;
+  border-radius: 999px;
+  background: var(--rg-copper-ink);
+  color: #fff;
+  font-weight: 650;
+  font-size: 1rem;
+  line-height: 1.2;
+  text-decoration: none;
+  white-space: nowrap;
+  transition:
+    background-color var(--rg-dur) var(--rg-ease),
+    box-shadow var(--rg-dur) var(--rg-ease);
+}
+
+.rg-btn__icon {
+  display: grid;
+  place-items: center;
+  width: 2.5rem;
+  height: 2.5rem;
+  border-radius: 50%;
+  background: rgb(255 255 255 / 0.16);
+  transition:
+    transform var(--rg-dur) var(--rg-ease),
+    background-color var(--rg-dur) var(--rg-ease);
+}
+
+.rg-btn:hover {
+  background: var(--rg-copper-dark);
+  box-shadow: 0 10px 28px -14px rgb(138 74 39 / 0.8);
+}
+
+.rg-btn:hover .rg-btn__icon {
+  transform: translateX(3px) rotate(-45deg);
+  background: rgb(255 255 255 / 0.26);
+}
+
+.rg-btn--ghost {
+  background: transparent;
+  color: inherit;
+  box-shadow: inset 0 0 0 1.5px currentColor;
+  padding-right: 1.4rem;
+}
+
+.rg-btn--ghost:hover {
+  background: rgb(255 255 255 / 0.08);
+  box-shadow: inset 0 0 0 1.5px var(--rg-copper-light);
+}
+
+.rg-btn--ghost.rg-btn--light:hover {
+  background: rgb(30 35 40 / 0.05);
+  box-shadow: inset 0 0 0 1.5px var(--rg-copper-ink);
+}
+
+/* Link tekstowy z podkreśleniem, które rośnie od lewej. */
+.rg-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-weight: 650;
+  color: var(--rg-copper-ink);
+  text-decoration: none;
+  background: linear-gradient(currentColor, currentColor) 0 100% / 0 1.5px no-repeat;
+  transition: background-size var(--rg-dur) var(--rg-ease);
+  padding-bottom: 2px;
+}
+
+.rg-link:hover {
+  background-size: 100% 1.5px;
+}
+
+.rg-on-slate .rg-link {
+  color: var(--rg-copper-light);
+}
+
+/* Okrągły przycisk ze strzałką. */
+.rg-round {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 2.75rem;
+  height: 2.75rem;
+  border-radius: 50%;
+  border: 1.5px solid currentColor;
+  color: inherit;
+  background: transparent;
+  transition:
+    background-color var(--rg-dur) var(--rg-ease),
+    color var(--rg-dur) var(--rg-ease),
+    border-color var(--rg-dur) var(--rg-ease),
+    transform var(--rg-dur) var(--rg-ease);
+}
+
+/* Fakty w parach etykieta i wartość. */
+.rg-facts {
+  display: grid;
+  margin: 0;
+}
+
+.rg-facts > div {
+  display: grid;
+  grid-template-columns: minmax(6.5rem, 0.6fr) minmax(0, 1fr);
+  gap: 1rem;
+  padding: 0.7rem 0;
+  border-bottom: 1px solid var(--rg-line);
+}
+
+.rg-facts dt {
+  color: var(--rg-ink-soft);
+}
+
+.rg-facts dd {
+  margin: 0;
+  font-weight: 650;
+}
+
+.rg-on-slate .rg-facts > div {
+  border-color: var(--rg-on-slate-line);
+}
+
+.rg-on-slate .rg-facts dt {
+  color: var(--rg-on-slate-soft);
+}
+
+/* Etykieta na zdjęciu: jednolita, bez szkła. */
+.rg-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  padding: 0.55rem 0.85rem 0.55rem 0.6rem;
+  border-radius: var(--rg-radius);
+  background: var(--rg-paper);
+  color: var(--rg-ink);
+  font-size: 0.9rem;
+  font-weight: 650;
+  line-height: 1.2;
+  box-shadow: 0 14px 30px -18px rgb(20 24 28 / 0.55);
+  white-space: nowrap;
+}
+
+.rg-tag__icon {
+  display: grid;
+  place-items: center;
+  width: 1.75rem;
+  height: 1.75rem;
+  border-radius: 50%;
+  background: var(--rg-copper-ink);
+  color: #fff;
+}
+
+/* Ocena z gwiazdkami. */
+.rg-rating {
+  display: flex;
+  align-items: center;
+  gap: 0.9rem;
+}
+
+.rg-stars {
+  display: inline-flex;
+  gap: 2px;
+  color: var(--rg-star);
+}
+
+.rg-skip {
+  position: absolute;
+  left: 1rem;
+  top: -4rem;
+  z-index: 100;
+  padding: 0.75rem 1rem;
+  background: var(--rg-copper-ink);
+  color: #fff;
+  border-radius: var(--rg-radius);
+}
+
+.rg-skip:focus {
+  top: 1rem;
+}
+
+@keyframes rg-rise {
+  from {
+    transform: translateY(14px);
+    opacity: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+  }
+}

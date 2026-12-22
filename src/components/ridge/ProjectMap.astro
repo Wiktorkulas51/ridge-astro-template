@@ -1,0 +1,162 @@
+---
+// Realizacje na schemacie Podkarpacia: odbiorca szuka dachu ze swojej okolicy, więc miejscowość jest
+// punktem wejścia, a karta obok podaje metraż, czas i materiał. Kontur to uproszczony schemat
+// województwa w rzucie z korektą szerokości geograficznej, nie mapa do nawigacji.
+import { getContent } from '@data';
+import { getLocale } from '@/i18n/config';
+import RidgeIcon from './RidgeIcon.astro';
+import { keepShortWords } from '@utils/typography';
+
+const locale = getLocale(Astro);
+const { home } = getContent(locale);
+const projects = home.projects;
+
+const outline =
+  'M32.2 60 L73.4 36 L96.6 20 L125 12 L145.6 20 L173.9 48 L202.3 56 L240.9 74 L279.5 86 L318.2 100 L302.7 128 L270.5 160 L253.8 190 L240.9 216 L225.4 256 L217.7 296 L233.2 336 L235.7 376 L202.3 364 L176.5 348 L137.8 330 L115.9 304 L73.4 296 L42.5 300 L19.3 286 L24.5 244 L19.3 196 L14.2 156 L21.9 116 L24.5 84 Z';
+
+// Pozycje w układzie viewBox 0 0 340 400, policzone z długości i szerokości geograficznej.
+const positions: Record<string, [number, number]> = {
+  Tyczyn: [126.2, 188],
+  Łańcut: [152, 166],
+  Krosno: [92.8, 242],
+  Dębica: [46.4, 170],
+  Jasło: [54.1, 230],
+  Strzyżów: [95.3, 206],
+};
+const context: { name: string; at: [number, number] }[] = [
+  { name: 'Przemyśl', at: [221.6, 224] },
+  { name: 'Sanok', at: [149.4, 268] },
+  { name: 'Mielec', at: [47.7, 122] },
+  { name: 'Stalowa Wola', at: [128.8, 64] },
+];
+const hq: [number, number] = [122.4, 172];
+const pins = projects.items.map((item) => ({ ...item, at: positions[item.town] ?? hq }));
+---
+
+<section class="rg-map" id="projects" data-rg-map>
+  <div class="rg-wrap">
+  <div class="rg-map__card rg-on-slate rg-map__grid">
+    <div class="rg-map__head">
+      <h2 class="rg-h2">{keepShortWords(projects.title)}</h2>
+      <span class="rg-flashing" aria-hidden="true"></span>
+      <p class="rg-lead">{keepShortWords(projects.lead)}</p>
+    </div>
+
+    <div class="rg-map__stage">
+      <svg class="rg-map__svg" viewBox="0 0 340 400" role="group" aria-label={projects.mapLabel}>
+        <defs>
+          <pattern id="rg-map-hatch" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(-32)">
+            <path d="M0 0 V7" class="rg-map__hatch" />
+          </pattern>
+        </defs>
+        <path class="rg-map__land" d={outline} />
+        <path d={outline} fill="url(#rg-map-hatch)" />
+        <circle class="rg-map__range" cx={hq[0]} cy={hq[1]} r="92" />
+        {context.map((town) => (
+          <g class="rg-map__town" aria-hidden="true">
+            <circle cx={town.at[0]} cy={town.at[1]} r="2.2" />
+            <text x={town.at[0] + 6} y={town.at[1] + 3.5}>{town.name}</text>
+          </g>
+        ))}
+        <g class="rg-map__hq" aria-hidden="true">
+          <path d={`M${hq[0] - 9} ${hq[1] + 4} L${hq[0]} ${hq[1] - 6} L${hq[0] + 9} ${hq[1] + 4}`} />
+          <text x={hq[0]} y={hq[1] - 11} text-anchor="middle">Rzeszów</text>
+        </g>
+        {pins.map((pin, index) => (
+          <g class="rg-map__pin" transform={`translate(${pin.at[0]} ${pin.at[1]})`} data-map-pin={index} aria-hidden="true">
+            <circle class="rg-map__pin-halo" r="11" />
+            <circle class="rg-map__pin-dot" r="5" />
+            <text x="10" y={pin.town === 'Tyczyn' ? 12 : -8}>{pin.town}</text>
+          </g>
+        ))}
+      </svg>
+      <p class="rg-map__legend">
+        <span class="rg-map__legend-hq" aria-hidden="true"></span>{projects.hqLabel}
+        <span class="rg-map__legend-range" aria-hidden="true"></span>{projects.rangeLabel}
+      </p>
+    </div>
+
+    <div class="rg-map__side">
+      <div class="rg-map__towns" role="tablist" aria-label={projects.mapLabel}>
+        {pins.map((pin, index) => (
+          <button
+            type="button"
+            role="tab"
+            class="rg-map__town-tab"
+            id={`rg-project-tab-${index}`}
+            aria-selected={index === 0 ? 'true' : 'false'}
+            aria-controls={`rg-project-${index}`}
+            tabindex={index === 0 ? 0 : -1}
+            data-map-tab={index}
+          >
+            <RidgeIcon name="pin" size={16} />
+            {pin.town}
+          </button>
+        ))}
+      </div>
+      {pins.map((pin, index) => (
+        <article class="rg-project" id={`rg-project-${index}`} role="tabpanel" aria-labelledby={`rg-project-tab-${index}`} data-map-card={index} hidden={index !== 0}>
+          <div class="rg-project__media">
+            <img src={pin.image.src} alt={pin.image.alt} width="1536" height="1024" loading="lazy" decoding="async" />
+          </div>
+          <div class="rg-project__body">
+            <p class="rg-project__place">{pin.town}, {pin.year}</p>
+            <h3 class="rg-h3">{pin.title}</h3>
+            <p class="rg-project__scope">{keepShortWords(pin.scope)}</p>
+            <dl class="rg-facts rg-project__facts">
+              <div><dt>{projects.labels.material}</dt><dd>{pin.material}</dd></div>
+              <div><dt>{projects.labels.area}</dt><dd class="rg-num">{pin.area}</dd></div>
+              <div><dt>{projects.labels.duration}</dt><dd>{pin.duration}</dd></div>
+            </dl>
+          </div>
+        </article>
+      ))}
+      <a class="rg-link rg-map__all" href={projects.cta.href}>
+        {projects.cta.label}
+        <RidgeIcon name="arrow" size={18} />
+      </a>
+    </div>
+  </div>
+  </div>
+</section>
+
+<script>
+  // Pin na mapie i zakładka miejscowości sterują tą samą kartą realizacji.
+  function initMap() {
+    document.querySelectorAll<HTMLElement>('[data-rg-map]').forEach((root) => {
+      if (root.dataset.ready) return;
+      root.dataset.ready = 'true';
+      const tabs = [...root.querySelectorAll<HTMLButtonElement>('[data-map-tab]')];
+      const cards = [...root.querySelectorAll<HTMLElement>('[data-map-card]')];
+      const pins = [...root.querySelectorAll<SVGGElement>('[data-map-pin]')];
+      const select = (index: number, focus = false) => {
+        tabs.forEach((tab, i) => {
+          const active = i === index;
+          tab.setAttribute('aria-selected', String(active));
+          tab.tabIndex = active ? 0 : -1;
+          if (active && focus) tab.focus();
+        });
+        cards.forEach((card, i) => (card.hidden = i !== index));
+        pins.forEach((pin, i) => pin.classList.toggle('is-active', i === index));
+      };
+      tabs.forEach((tab, index) => {
+        tab.addEventListener('click', () => select(index));
+        tab.addEventListener('keydown', (event) => {
+          const step =
+            event.key === 'ArrowRight' || event.key === 'ArrowDown' ? 1 : event.key === 'ArrowLeft' || event.key === 'ArrowUp' ? -1 : 0;
+          if (!step) return;
+          event.preventDefault();
+          select((index + step + tabs.length) % tabs.length, true);
+        });
+      });
+      pins.forEach((pin, index) => {
+        pin.addEventListener('click', () => select(index));
+        pin.addEventListener('mouseenter', () => pin.classList.add('is-hover'));
+        pin.addEventListener('mouseleave', () => pin.classList.remove('is-hover'));
+      });
+      select(0);
+    });
+  }
+  initMap();
+  document.addEventListener('astro:after-swap', initMap);
+</script>

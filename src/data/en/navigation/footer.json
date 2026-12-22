@@ -1,0 +1,61 @@
+{
+  "about": "Roofing and sheet metal work in Rzeszów since 2009. We replace roofs, fix leaks and fit gutters and roof windows.",
+  "contactTitle": "Contact",
+  "copyrightText": "All rights reserved.",
+  "attribution": {
+    "label": "Built by WebScale",
+    "href": "https://webscale.pl/",
+    "prefix": "Created by",
+    "linkLabel": "WebScale"
+  },
+  "aria": {
+    "quickNav": "Quick links and documents",
+    "legalDocs": "Legal documents"
+  },
+  "columns": [
+    {
+      "title": "Services",
+      "links": [
+        { "label": "Roof replacement", "href": "/services/roof-replacement/" },
+        { "label": "Roof repairs", "href": "/services/roof-repairs/" },
+        { "label": "Gutters and roof windows", "href": "/services/gutters-and-roof-windows/" }
+      ]
+    },
+    {
+      "title": "Company",
+      "links": [
+        { "label": "About", "href": "/about/" },
+        { "label": "Work", "href": "/work/" },
+        { "label": "Contact", "href": "/contact/" }
+      ]
+    },
+    {
+      "title": "Legal",
+      "links": [
+        { "label": "Privacy Policy", "href": "/privacy-policy/" },
+        { "label": "Terms of Service", "href": "/terms/" },
+        { "label": "Cookies", "href": "/cookies/" }
+      ]
+    }
+  ],
+  "legal": [
+    { "label": "Privacy Policy", "href": "/privacy-policy/" },
+    { "label": "Terms of Service", "href": "/terms/" },
+    { "label": "Cookies", "href": "/cookies/" }
+  ],
+  "newsletter": {
+    "title": "Stay in touch",
+    "description": "Short news from us, a few times a year. No spam.",
+    "placeholder": "Your email address",
+    "consent": "I agree to the privacy policy."
+  },
+  "promo": {
+    "tagline": "Inspection and written quote",
+    "title": "A leaking roof or a new one planned?",
+    "description": "We visit, check the roof and send you a written quote within 48 hours.",
+    "ctaLabel": "Book an inspection",
+    "ctaHref": "/contact/",
+    "imageSrc": "/images/demo/hero-roofers.webp",
+    "imageAlt": "Roofers working on a roof"
+  }
+}

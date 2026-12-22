@@ -1,0 +1,92 @@
+{
+  "seo": {
+    "title": "Rynny i okna dachowe",
+    "description": "Montaż rynien, obróbek blacharskich i okien dachowych w Rzeszowie i na Podkarpaciu. Wycena w 48 h, gwarancja 15 lat na robociznę."
+  },
+  "label": "Rynny i okna dachowe",
+  "heroImage": {
+    "alt": "Nowa rynna aluminiowa na domu",
+    "note": "Rynny od 95 zł/mb"
+  },
+  "tagline": "Usługi, rynny i okna dachowe",
+  "title": "Rynny i okna dachowe, które pozostają szczelne.",
+  "lead": "Woda ma odchodzić z dala od ścian, a okno połaciowe ma być suche przez cały rok. Montujemy oba, a obróbki wykonujemy na miejscu.",
+  "sections": [
+    {
+      "heading": "Rynny i rury spustowe",
+      "body": "Dobieramy system 125 lub 150 mm do powierzchni dachu. Ustawiamy spadek 0,5% i zawiesia co około 50 cm, żeby zimą woda nie stała w rynnie."
+    },
+    {
+      "heading": "Obróbki blacharskie",
+      "body": "Kominy, ściany szczytowe i przejścia przez dach to najczęstsze źródło przecieków. Obróbki wykonujemy na miejscu z blachy powlekanej, dopasowane do pokrycia."
+    },
+    {
+      "heading": "Okna dachowe",
+      "body": "Montujemy okna z kołnierzem i obróbką, wycinamy łaty na miarę i izolujemy okno dookoła. Po montażu sprawdzamy szczelność podczas deszczu."
+    }
+  ],
+  "cta": {
+    "label": "Umów wycenę",
+    "href": "/contact/"
+  },
+  "hero": {
+    "title": "Rynny i okna dachowe bez przecieków przy krawędzi",
+    "lead": "Dobieramy rynny do powierzchni dachu, a okna montujemy z zestawem i obróbką, które zatrzymują wodę na poziomie połaci.",
+    "image": {
+      "src": "/images/demo/service-gutters.webp",
+      "alt": "Montaż rynny na elewacji domu"
+    },
+    "facts": [
+      { "label": "Czas realizacji", "value": "1 do 3 dni" },
+      { "label": "Cena od", "value": "95 zł/mb rynien, 1 400 zł za okno" },
+      { "label": "Gwarancja", "value": "15 lat" }
+    ]
+  },
+  "intro": [
+    "Rynny i obróbki to część dachu, którą łatwo pominąć przy budowie, a która decyduje, czy elewacja i fundamenty pozostaną suche. Montujemy je zawsze razem z wymianą pokrycia albo osobno, jeśli sam dach jest w dobrym stanie.",
+    "Okno dachowe wymaga dokładnie wyciętych łat i prawidłowej obróbki. Błąd widać dopiero po pierwszych deszczach, dlatego montujemy okna tylko z kołnierzem i pełną obróbką."
+  ],
+  "materialsTable": {
+    "title": "Rynny, obróbki i okna",
+    "columns": ["Materiał", "Trwałość", "Cena od", "Czas realizacji"],
+    "rows": [
+      ["Rynny stalowe ocynkowane", "30 do 40 lat", "95 zł/mb", "1 do 2 dni"],
+      ["Rynny aluminiowe", "40 lat i więcej", "120 zł/mb", "1 do 2 dni"],
+      ["Obróbki z blachy powlekanej", "25 do 30 lat", "85 zł/mb", "w ramach montażu"],
+      ["Okno dachowe, standard", "30 lat i więcej", "1 400 zł za sztukę", "1 dzień"],
+      ["Okno dachowe z roletą", "30 lat i więcej", "2 200 zł za sztukę", "1 dzień"]
+    ]
+  },
+  "scope": {
+    "title": "Co obejmuje montaż",
+    "items": [
+      "Demontaż starych rynien i rur spustowych",
+      "Montaż rynien z zawiesiami i prawidłowym spadkiem",
+      "Obróbki przy kominach, ścianach i przejściach przez dach",
+      "Wycięcie łat i montaż okna dachowego z zestawem",
+      "Izolacja i wykończenie wokół okna",
+      "Próba szczelności po deszczu i protokół"
+    ]
+  },
+  "faq": {
+    "title": "Najczęstsze pytania",
+    "items": [
+      {
+        "question": "Jaki przekrój rynny wybrać?",
+        "answer": "Typowy dom z dachem dwuspadowym spokojnie obsłuży rynna 125 mm, a przy dużej połaci lub wietrznym terenie bierzemy 150 mm. Dobór liczymy na podstawie powierzchni dachu."
+      },
+      {
+        "question": "Czy okno dachowe wymienić razem z pokryciem?",
+        "answer": "Nie musi, ale to dobry moment. Podczas wymiany pokrycia łatwo odnowić kołnierz i obróbkę, a robocizna wychodzi taniej niż osobny montaż."
+      },
+      {
+        "question": "Dlaczego obróbki są w wycenie osobną pozycją?",
+        "answer": "Bo to one najczęściej przepuszczają wodę. Pokazujemy je osobno, żeby Państwo widzieli, za co płacą, a nie tylko łączną kwotę."
+      },
+      {
+        "question": "Czy ekipa montuje rynny na dachu, który ma już pokrycie?",
+        "answer": "Tak, bez wymiany pokrycia. Sprawdzamy stan zawiesi i spadek, a jeśli odcinek rynny jest odkształcony, proponujemy wymianę tego fragmentu."
+      }
+    ]
+  }
+}

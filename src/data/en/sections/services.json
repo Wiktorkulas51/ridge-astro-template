@@ -1,0 +1,40 @@
+{
+  "title": "Roofing and sheet metal, from one crew",
+  "description": "Book one service or combine several. Every job starts with an inspection and a written quote.",
+  "link": {
+    "label": "All services",
+    "href": "/services/"
+  },
+  "items": [
+    {
+      "title": "Roof replacement",
+      "description": "New tiles or metal roofing, with a new membrane, battens and flashings.",
+      "href": "/services/roof-replacement/",
+      "image": {
+        "src": "/images/demo/service-tile.webp",
+        "alt": "Clay roof tiles on a new roof",
+        "placeholder": "Photo slot, 4:3. Roof replacement in progress."
+      }
+    },
+    {
+      "title": "Roof repairs",
+      "description": "We find where the water gets in and fix the cause, so the stain stops coming back.",
+      "href": "/services/roof-repairs/",
+      "image": {
+        "src": "/images/demo/service-repairs.webp",
+        "alt": "Roofer checking damaged roofing",
+        "placeholder": "Photo slot, 4:3. Repair in progress."
+      }
+    },
+    {
+      "title": "Gutters and roof windows",
+      "description": "We fit gutters, metal flashings and roof windows, sealed so that water stays out.",
+      "href": "/services/gutters-and-roof-windows/",
+      "image": {
+        "src": "/images/demo/service-gutters.webp",
+        "alt": "Gutter on a house facade",
+        "placeholder": "Photo slot, 4:3. Gutter fitting in progress."
+      }
+    }
+  ]
+}

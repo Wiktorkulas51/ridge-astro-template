@@ -1,0 +1,24 @@
+{
+  "title": "What our clients say",
+  "rating": {
+    "score": "4.9",
+    "label": "average from 127 reviews"
+  },
+  "items": [
+    {
+      "quote": "We had the roof replaced in six days, and the crew cleaned up after themselves. The price in the contract was exactly what we paid.",
+      "author": "Marek K.",
+      "role": "Roof replacement, Tyczyn"
+    },
+    {
+      "quote": "I called on Thursday, the inspection was on Monday, and the quote came within 48 hours. The foreman showed me every element before the handover.",
+      "author": "Anna W.",
+      "role": "Metal tile sheets, Łańcut"
+    },
+    {
+      "quote": "They found a leak that had bothered us for two winters in under an hour. The repair was solid, and the warranty is in writing.",
+      "author": "Jan S.",
+      "role": "Repairs and inspections, Krosno"
+    }
+  ]
+}

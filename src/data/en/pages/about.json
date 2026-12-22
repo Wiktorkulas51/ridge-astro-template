@@ -1,0 +1,60 @@
+{
+  "seo": {
+    "title": "About Ridge Roofing | Roofing Crew in Rzeszów Since 2009",
+    "description": "Roofers in Rzeszów since 2009. Meet our nine-person crew, see how we work and what we guarantee on every roof we replace or repair, and why."
+  },
+  "label": "About",
+  "heroImage": {
+    "alt": "Ridge Roofing crew on a roof in Rzeszów",
+    "note": "Since 2009"
+  },
+  "tagline": "About us",
+  "title": "Roofers from Rzeszów who back their work with a warranty.",
+  "lead": "Since 2009 we have replaced and repaired roofs in Rzeszów and the surrounding area. We are a small, steady crew, and you deal with one contact from the quote to the handover.",
+  "sections": [
+    {
+      "heading": "How we started",
+      "body": "We began in 2009 as a two-person crew with one scaffold. The first jobs were roof renovations around Rzeszów, mostly on family houses."
+    },
+    {
+      "heading": "Where we work",
+      "body": "Rzeszów and 60 km around: Łańcut, Strzyżów, Ropczyce, Krosno, Dębica and Jasło. We only take jobs we can finish on the dates we give you."
+    },
+    {
+      "heading": "What we promise",
+      "body": "A written quote within 48 hours, a 15-year labour warranty, and one foreman who answers the phone."
+    }
+  ],
+  "cta": {
+    "label": "Book an inspection",
+    "href": "/contact/"
+  },
+  "team": {
+    "title": "Our team",
+    "text": "Nine people: roofers, a sheet metal worker and a site foreman. The same crew returns to the sites it worked on and knows every house it has covered.",
+    "image": {
+      "src": "/images/demo/team.webp",
+      "alt": "Ridge Roofing team in front of the company yard"
+    }
+  },
+  "facts": [
+    { "value": "640", "label": "roofs replaced or repaired" },
+    { "value": "15", "label": "years of labour warranty" },
+    { "value": "9", "label": "people in the crew" },
+    { "value": "48 h", "label": "to a written quote" }
+  ],
+  "values": [
+    {
+      "title": "An honest quote",
+      "text": "We give you the price before the work and do not change it without your written agreement."
+    },
+    {
+      "title": "Materials with a proven track record",
+      "text": "We choose brands with a manufacturer's warranty and a good reputation on the market."
+    },
+    {
+      "title": "A clean site",
+      "text": "We clean up after every working day and take the old roofing away."
+    }
+  ]
+}

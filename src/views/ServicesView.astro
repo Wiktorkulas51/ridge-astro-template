@@ -1,0 +1,24 @@
+---
+import Layout from '@layouts/Layout.astro';
+import PageHeader from '@components/ridge/PageHeader.astro';
+import ServiceGroups from '@components/ridge/ServiceGroups.astro';
+import RoofSection from '@components/ridge/RoofSection.astro';
+import ContactBlock from '@components/ridge/ContactBlock.astro';
+import { getContent } from '@data';
+import { getLocale } from '@/i18n/config';
+
+const locale = getLocale(Astro);
+const { servicesPage: page } = getContent(locale);
+---
+
+<Layout title={page.seo.title} description={page.seo.description}>
+  <PageHeader
+    title={page.title}
+    lead={page.lead}
+    image={{ src: '/images/demo/service-metal.webp', alt: page.heroImage?.alt ?? page.title }}
+    crumbs={[{ label: page.label }]}
+  />
+  <ServiceGroups />
+  <RoofSection />
+  <ContactBlock />
+</Layout>

@@ -1,0 +1,15 @@
+---
+// Znak Ridge: kalenica nad nazwą. Miedziany szczyt i łupkowa nazwa, wersja jasna przez klasę.
+interface Props {
+  size?: 'sm' | 'lg';
+}
+const { size = 'sm' } = Astro.props;
+---
+
+<span class:list={['rg-wordmark', `rg-wordmark--${size}`]}>
+  <svg class="rg-wordmark__sign" viewBox="0 0 40 28" aria-hidden="true" focusable="false">
+    <path d="M2 21 20 4l18 17" />
+    <path d="M9 26h22" />
+  </svg>
+  <span class="rg-wordmark__name">Ridge</span>
+</span>

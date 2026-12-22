@@ -1,0 +1,92 @@
+{
+  "seo": {
+    "title": "Roof Replacement in Rzeszów | Clay, Concrete and Metal Roofs",
+    "description": "Full roof replacement in Rzeszów and the Podkarpackie region, with clay, concrete or metal roofing. Written quote in 48 hours and a 15-year labour warranty."
+  },
+  "label": "Roof replacement",
+  "heroImage": {
+    "alt": "New clay tile roof on a family house",
+    "note": "Clay, concrete or metal roofing"
+  },
+  "tagline": "Services, roof replacement",
+  "title": "Roof replacement in Rzeszów and the Podkarpackie region.",
+  "lead": "New roofs and full replacements with a written quote, a 15-year labour warranty and a crew from Rzeszów.",
+  "sections": [
+    {
+      "heading": "Step by step",
+      "body": "We start with an inspection and a measurement. Then we remove the old roofing, check the battens and timber, lay the membrane and fit the new battens and roofing. Flashings at the chimney and the ridge are done at the same time, not left for later."
+    },
+    {
+      "heading": "Why replace rather than patch",
+      "body": "After thirty years, battens and membrane are often worn out, and you cannot see that from below. A patch leaves that risk where it is. A full replacement comes with a warranty on the whole roof plane."
+    },
+    {
+      "heading": "A price without hidden costs",
+      "body": "The quote lists the scope, the material and the labour. If the timber needs replacing once the old roof is off, we show you the damage in photos and add the cost only after your written agreement."
+    }
+  ],
+  "cta": {
+    "label": "Free quote",
+    "href": "/contact/"
+  },
+  "hero": {
+    "title": "A new roof from the battens up",
+    "lead": "We strip the old roofing, check the timber and lay a new roof with membrane, battens and flashings.",
+    "image": {
+      "src": "/images/demo/service-tile.webp",
+      "alt": "Clay roof tiles on a new roof"
+    },
+    "facts": [
+      { "label": "Lead time", "value": "5 to 10 working days" },
+      { "label": "Price from", "value": "PLN 180/m² with labour" },
+      { "label": "Warranty", "value": "15 years" }
+    ]
+  },
+  "intro": [
+    "We replace roofs in Rzeszów and the surrounding area, from family houses built in the 1970s to new buildings. We work with clay and concrete tiles, metal tile sheets and standing seam metal.",
+    "Every replacement starts with an inspection and a measurement. You get a written quote within 48 hours, and after the handover a 15-year labour warranty on paper."
+  ],
+  "materialsTable": {
+    "title": "Materials for a roof replacement",
+    "columns": ["Material", "Durability", "Price from", "Lead time"],
+    "rows": [
+      ["Clay tiles", "over 50 years", "from PLN 180/m²", "5 to 10 days"],
+      ["Concrete tiles", "40 to 50 years", "from PLN 160/m²", "5 to 10 days"],
+      ["Metal tile sheets", "30 to 40 years", "from PLN 150/m²", "3 to 6 days"],
+      ["Standing seam metal", "40 years or more", "from PLN 210/m²", "5 to 8 days"],
+      ["Torch-on felt (flat roofs)", "20 to 25 years", "from PLN 120/m²", "2 to 4 days"]
+    ]
+  },
+  "scope": {
+    "title": "What the job includes",
+    "items": [
+      "Removal and disposal of the old roofing",
+      "Inspection of the timber and replacement of damaged parts",
+      "Membrane laid with proper overlaps",
+      "Battens, counter-battens and ventilation under the roofing",
+      "New roofing with ridges and eaves",
+      "Flashings at chimneys and dormers, clean-up and handover with the warranty in writing"
+    ]
+  },
+  "faq": {
+    "title": "Frequently asked questions",
+    "items": [
+      {
+        "question": "How long does a roof replacement take?",
+        "answer": "A typical family house with 150 to 200 m² of roof takes 5 to 10 working days, depending on the material and the weather. The date is in the quote."
+      },
+      {
+        "question": "Do we have to move out during the work?",
+        "answer": "No. The crew works on the roof, and in the rooms under the roof we cover everything with foil. Noisy work takes place between 7:00 AM and 5:00 PM."
+      },
+      {
+        "question": "Does a roof replacement need a permit?",
+        "answer": "A straightforward replacement of the roofing usually does not, as long as we do not change the structure or the look of the building. If in doubt, we check before the work starts and tell you plainly."
+      },
+      {
+        "question": "What if the roof leaks a few years later?",
+        "answer": "We give a 15-year labour warranty on paper and fix workmanship defects free of charge. The material carries the manufacturer's warranty."
+      }
+    ]
+  }
+}

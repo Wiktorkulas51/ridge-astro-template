@@ -1,0 +1,244 @@
+---
+// Pasek na łupku przechodzi płynnie w hero, więc nie odcina się od niego białym tłem.
+// „Usługi” otwiera mega menu z miniaturami zdjęć: odbiorca rozpoznaje swój dach szybciej po
+// obrazie niż po nazwie. Poniżej 1100 px menu jest pełnoekranowym panelem z telefonem i CTA.
+import { getContent } from '@data';
+import { getLocale, localeMeta } from '@/i18n/config';
+import { alternates, currentRoute, routePath } from '@/i18n/routes';
+import LanguageSwitcher from '@components/ui/molecules/Navbar/shared/LanguageSwitcher.astro';
+import RidgeIcon from './RidgeIcon.astro';
+import Wordmark from './Wordmark.astro';
+
+const locale = getLocale(Astro);
+const { header, company } = getContent(locale);
+const route = currentRoute(Astro.url);
+const languages = route ? alternates(route.id) : [];
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+const phoneHref = `tel:${company.phone.replace(/[^\d+]/g, '')}`;
+const homeHref = routePath('home', locale);
+const path = Astro.url.pathname.slice(base.length) || '/';
+const isCurrent = (href: string) => href !== homeHref && path.startsWith(href);
+const megaItem = header.items.find((item) => item.children?.length);
+---
+
+<a class="rg-skip" href="#main-content">{header.aria.skip}</a>
+<header class="rg-header" data-rg-header>
+  <div class="rg-wrap rg-header__bar">
+    <a class="rg-header__logo" href={homeHref} aria-label={company.name}>
+      <Wordmark />
+    </a>
+
+    <nav class="rg-header__nav" aria-label={header.aria.navMain}>
+      <ul class="rg-header__links">
+        {header.items.map((item) => (
+          <li class:list={['rg-header__item', { 'has-mega': item.children?.length }]}>
+            <a class:list={['rg-header__link', { 'is-current': isCurrent(item.href) }]} href={item.href}>
+              {item.label}
+            </a>
+            {item.children?.length ? (
+              <button
+                type="button"
+                class="rg-header__expand"
+                aria-expanded="false"
+                aria-controls="rg-mega"
+                aria-label={header.aria.menuExpand}
+                data-mega-toggle
+              >
+                <RidgeIcon name="chevron" size={16} />
+              </button>
+            ) : null}
+          </li>
+        ))}
+      </ul>
+    </nav>
+
+    <div class="rg-header__actions">
+      <div class="rg-header__lang-menu">
+        <LanguageSwitcher tone="dark" />
+      </div>
+      <a class="rg-header__phone" href={phoneHref}>
+        <RidgeIcon name="phone" size={18} />
+        <span class="rg-num">{company.phone}</span>
+      </a>
+      <a class="rg-btn rg-header__cta" href={header.cta.href}>
+        {header.cta.label}
+        <span class="rg-btn__icon"><RidgeIcon name="arrow" size={18} /></span>
+      </a>
+      <a class="rg-round rg-header__call" href={phoneHref} aria-label={company.phone}>
+        <RidgeIcon name="phone" size={18} />
+      </a>
+      <button type="button" class="rg-round rg-header__menu" aria-expanded="false" aria-controls="rg-drawer" data-drawer-open>
+        <RidgeIcon name="menu" size={20} />
+        <span class="sr-only">{header.aria.menuOpen}</span>
+      </button>
+    </div>
+  </div>
+
+  {megaItem && (
+    <div class="rg-mega" id="rg-mega" data-mega hidden>
+      <div class="rg-wrap rg-mega__grid">
+        <ul class="rg-mega__list">
+          {megaItem.children!.map((child) => (
+            <li>
+              <a class="rg-mega__item" href={child.href}>
+                <span class="rg-mega__thumb">
+                  {child.image && <img src={child.image.src} alt="" width="320" height="214" loading="lazy" decoding="async" />}
+                </span>
+                <span class="rg-mega__text">
+                  <span class="rg-mega__name">{child.label}</span>
+                  {child.description && <span class="rg-mega__desc">{child.description}</span>}
+                </span>
+              </a>
+            </li>
+          ))}
+        </ul>
+        <aside class="rg-mega__aside">
+          <p class="rg-mega__aside-title">{header.megaAside.title}</p>
+          <p class="rg-mega__aside-text">{header.megaAside.text}</p>
+          <a class="rg-mega__phone rg-num" href={phoneHref}>{company.phone}</a>
+          <a class="rg-link" href={megaItem.href}>
+            {header.megaAside.allLabel}
+            <RidgeIcon name="arrow" size={18} />
+          </a>
+        </aside>
+      </div>
+    </div>
+  )}
+</header>
+
+<div class="rg-drawer" id="rg-drawer" data-drawer hidden role="dialog" aria-modal="true" aria-label={header.aria.drawer}>
+  <div class="rg-drawer__top rg-wrap">
+    <a class="rg-header__logo" href={homeHref} aria-label={company.name}><Wordmark /></a>
+    <button type="button" class="rg-round rg-drawer__close" data-drawer-close>
+      <RidgeIcon name="close" size={20} />
+      <span class="sr-only">{header.aria.menuClose}</span>
+    </button>
+  </div>
+  <div class="rg-drawer__body rg-wrap">
+    <ul class="rg-drawer__links">
+      {header.items.map((item) => (
+        <li>
+          <a class:list={['rg-drawer__link', { 'is-current': isCurrent(item.href) }]} href={item.href}>{item.label}</a>
+        </li>
+      ))}
+    </ul>
+    {megaItem && (
+      <ul class="rg-drawer__services">
+        {megaItem.children!.map((child) => (
+          <li>
+            <a class="rg-drawer__service" href={child.href}>
+              {child.image && <img src={child.image.src} alt="" width="160" height="107" loading="lazy" decoding="async" />}
+              <span>{child.label}</span>
+            </a>
+          </li>
+        ))}
+      </ul>
+    )}
+  </div>
+  <div class="rg-drawer__foot">
+    <div class="rg-wrap rg-drawer__foot-inner">
+      <a class="rg-drawer__phone" href={phoneHref}>
+        <span class="rg-contact__phone-icon"><RidgeIcon name="phone" size={20} /></span>
+        <span class="rg-num">{company.phone}</span>
+      </a>
+      <a class="rg-btn" href={header.cta.href}>
+        {header.cta.label}
+        <span class="rg-btn__icon"><RidgeIcon name="arrow" size={18} /></span>
+      </a>
+      {languages.length > 1 && (
+        <div class="rg-drawer__langs">
+          {languages.map((item) => (
+            <a
+              class:list={['rg-header__lang', { 'is-current': item.locale === locale }]}
+              href={item.href}
+              hreflang={localeMeta[item.locale].hreflang}
+              lang={localeMeta[item.locale].hreflang}
+            >
+              {localeMeta[item.locale].label}
+            </a>
+          ))}
+        </div>
+      )}
+    </div>
+  </div>
+</div>
+
+<script>
+  // Mega menu otwiera się po najechaniu i kliknięciu strzałki, zamyka Escape i kliknięciem obok.
+  // Panel mobilny blokuje przewijanie strony i oddaje fokus przyciskowi, który go otworzył.
+  function initHeader() {
+    const header = document.querySelector<HTMLElement>('[data-rg-header]');
+    if (!header || header.dataset.ready) return;
+    header.dataset.ready = 'true';
+
+    const onScroll = () => header.classList.toggle('is-scrolled', window.scrollY > 8);
+    onScroll();
+    window.addEventListener('scroll', onScroll, { passive: true });
+
+    const mega = header.querySelector<HTMLElement>('[data-mega]');
+    const toggle = header.querySelector<HTMLButtonElement>('[data-mega-toggle]');
+    const item = header.querySelector<HTMLElement>('.has-mega');
+    let closeTimer: number | undefined;
+    const setMega = (open: boolean) => {
+      if (!mega || !toggle) return;
+      window.clearTimeout(closeTimer);
+      mega.hidden = !open;
+      toggle.setAttribute('aria-expanded', String(open));
+      header.classList.toggle('is-mega', open);
+    };
+    if (mega && toggle && item) {
+      const hoverable = window.matchMedia('(hover: hover)');
+      toggle.addEventListener('click', () => setMega(mega.hidden));
+      [item, mega].forEach((el) => {
+        el.addEventListener('mouseenter', () => hoverable.matches && setMega(true));
+        el.addEventListener('mouseleave', () => {
+          if (!hoverable.matches) return;
+          closeTimer = window.setTimeout(() => setMega(false), 160);
+        });
+      });
+      document.addEventListener('keydown', (event) => {
+        if (event.key === 'Escape' && !mega.hidden) {
+          setMega(false);
+          toggle.focus();
+        }
+      });
+      document.addEventListener('click', (event) => {
+        if (!mega.hidden && !header.contains(event.target as Node)) setMega(false);
+      });
+    }
+
+    const drawer = document.querySelector<HTMLElement>('[data-drawer]');
+    const openBtn = header.querySelector<HTMLButtonElement>('[data-drawer-open]');
+    const closeBtn = drawer?.querySelector<HTMLButtonElement>('[data-drawer-close]');
+    const setDrawer = (open: boolean) => {
+      if (!drawer || !openBtn) return;
+      drawer.hidden = !open;
+      openBtn.setAttribute('aria-expanded', String(open));
+      document.documentElement.classList.toggle('rg-locked', open);
+      // Płynne przewijanie zatrzymuje się razem z panelem, inaczej przewija stronę pod menu.
+      document.dispatchEvent(new CustomEvent('drawer:toggle', { detail: open }));
+      (open ? closeBtn : openBtn)?.focus();
+    };
+    openBtn?.addEventListener('click', () => setDrawer(true));
+    closeBtn?.addEventListener('click', () => setDrawer(false));
+    drawer?.addEventListener('keydown', (event) => {
+      if (event.key === 'Escape') setDrawer(false);
+      if (event.key !== 'Tab') return;
+      const focusable = [...drawer.querySelectorAll<HTMLElement>('a, button')];
+      const first = focusable[0];
+      const last = focusable[focusable.length - 1];
+      if (event.shiftKey && document.activeElement === first) {
+        event.preventDefault();
+        last.focus();
+      } else if (!event.shiftKey && document.activeElement === last) {
+        event.preventDefault();
+        first.focus();
+      }
+    });
+    window.matchMedia('(min-width: 1100px)').addEventListener('change', (event) => {
+      if (event.matches && drawer && !drawer.hidden) setDrawer(false);
+    });
+  }
+  initHeader();
+  document.addEventListener('astro:after-swap', initHeader);
+</script>

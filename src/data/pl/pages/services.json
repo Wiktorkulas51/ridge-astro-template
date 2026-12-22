@@ -1,0 +1,32 @@
+{
+  "seo": {
+    "title": "Usługi dekarskie i blacharskie",
+    "description": "Wymiana pokrycia, naprawy, rynny i okna dachowe w Rzeszowie i na Podkarpaciu. Ceny od i wycena w 48 h."
+  },
+  "label": "Usługi",
+  "heroImage": {
+    "alt": "Dach po wymianie pokrycia"
+  },
+  "tagline": "Usługi",
+  "title": "Dach, rynny i okna dachowe od jednej ekipy.",
+  "lead": "Można wybrać jedną usługę albo połączyć kilka. Każda zaczyna się od oględzin i pisemnej wyceny.",
+  "intro": "Poniżej trzy grupy usług. Każda ma osobną stronę z zakresem prac, tabelą materiałów i odpowiedziami na najczęstsze pytania.",
+  "sections": [
+    {
+      "heading": "Wymiana pokrycia",
+      "body": "Nowy dach od łat w górę: membrana, dachówka lub blacha, obróbki i sprzątanie."
+    },
+    {
+      "heading": "Naprawy dachu",
+      "body": "Przecieki, uszkodzone dachówki i obróbki przy kominach. Najpierw znajdujemy przyczynę, potem naprawiamy i dokumentujemy prace."
+    },
+    {
+      "heading": "Rynny i okna dachowe",
+      "body": "Rynny dobrane do dachu, obróbki blacharskie i okna dachowe montowane z pełną szczelnością."
+    }
+  ],
+  "cta": {
+    "label": "Bezpłatna wycena",
+    "href": "/contact/"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "fullName": "Ridge Dachy Sp. z o.o.",
+  "name": "Ridge Dachy",
+  "branding": {
+    "icon": "leaf",
+    "font": "Bebas Neue, Manrope",
+    "tagline": "Dekarstwo i blacharstwo w Rzeszowie i na Podkarpaciu.",
+    "logoImage": "/assets/placeholders/logo-placeholder.svg",
+    "favicon": "/favicon.svg",
+    "logoSuffix": "Logo"
+  },
+  "tagline": "Dekarstwo i blacharstwo w Rzeszowie i na Podkarpaciu.",
+  "email": "kontakt@ridge-dachy.pl",
+  "phone": "+48 17 853 42 16",
+  "address": "ul. Kasztanowa 12",
+  "zipCode": "35-001",
+  "city": "Rzeszów",
+  "hours": "Poniedziałek do piątku, 7:00 do 17:00. Sobota, 8:00 do 13:00.",
+  "socials": {
+    "instagram": "https://instagram.com/",
+    "linkedin": "https://linkedin.com/"
+  },
+  "nip": "813-427-15-90",
+  "demoNotice": "Dekarstwo i naprawy dachów w regionie rzeszowskim."
+}

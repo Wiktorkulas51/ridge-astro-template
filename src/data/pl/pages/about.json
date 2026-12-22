@@ -1,0 +1,60 @@
+{
+  "seo": {
+    "title": "O firmie Ridge Dachy",
+    "description": "Dekarze z Rzeszowa od 2009 roku. Przedstawiamy zespół, zasady pracy i to, co gwarantujemy."
+  },
+  "label": "O nas",
+  "heroImage": {
+    "alt": "Ekipa Ridge Dachy na dachu w Rzeszowie",
+    "note": "Od 2009 roku"
+  },
+  "tagline": "O nas",
+  "title": "Dekarze z Rzeszowa, którzy stoją za swoją gwarancją.",
+  "lead": "Od 2009 roku wymieniamy i naprawiamy dachy w Rzeszowie i okolicy. Mała, stała ekipa i jeden kontakt od wyceny do odbioru.",
+  "sections": [
+    {
+      "heading": "Jak zaczynaliśmy",
+      "body": "Firmę założyliśmy w 2009 roku jako dwuosobowa ekipa z jednym rusztowaniem. Pierwsze zlecenia to remonty dachów w okolicy Rzeszowa, głównie domów jednorodzinnych."
+    },
+    {
+      "heading": "Gdzie pracujemy",
+      "body": "Rzeszów i 60 km wokół: Łańcut, Strzyżów, Ropczyce, Krosno, Dębica i Jasło. Bierzemy tylko zlecenia, które zrobimy w podanym terminie."
+    },
+    {
+      "heading": "Co obiecujemy",
+      "body": "Pisemną wycenę w ciągu 48 godzin, gwarancję 15 lat na robociznę i jednego kierownika, który odbiera telefon."
+    }
+  ],
+  "cta": {
+    "label": "Umów oględziny",
+    "href": "/contact/"
+  },
+  "team": {
+    "title": "Nasz zespół",
+    "text": "Dziewięć osób: dekarze, blacharz i kierownik budowy. Ta sama ekipa wraca na budowy, na których pracowała, i zna każdy dom, który zrobiła.",
+    "image": {
+      "src": "/images/demo/team.webp",
+      "alt": "Zespół Ridge Dachy przed siedzibą firmy"
+    }
+  },
+  "facts": [
+    { "value": "640", "label": "dachów wymienionych lub naprawionych" },
+    { "value": "15", "label": "lat gwarancji na robociznę" },
+    { "value": "9", "label": "osób w ekipie" },
+    { "value": "48 h", "label": "na pisemną wycenę" }
+  ],
+  "values": [
+    {
+      "title": "Uczciwa wycena",
+      "text": "Podajemy cenę przed rozpoczęciem prac i nie zmieniamy jej bez Państwa pisemnej zgody."
+    },
+    {
+      "title": "Materiały, które się sprawdziły",
+      "text": "Wybieramy marki z gwarancją producenta i dobrą opinią na rynku."
+    },
+    {
+      "title": "Czysta posesja",
+      "text": "Sprzątamy po każdym dniu pracy i wywozimy stare pokrycie."
+    }
+  ]
+}

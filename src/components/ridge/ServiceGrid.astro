@@ -1,0 +1,39 @@
+---
+// Usługi jako karty w kształcie połaci: górna krawędź karty wznosi się w prawo, dolna krawędź zdjęcia
+// też. Cena od leży chipem na zdjęciu, bo odbiorca boi się ukrytych kosztów i szuka jej najpierw.
+import { getContent } from '@data';
+import { getLocale } from '@/i18n/config';
+import RidgeIcon from './RidgeIcon.astro';
+import { keepShortWords } from '@utils/typography';
+
+const locale = getLocale(Astro);
+const { home } = getContent(locale);
+const services = home.services;
+---
+
+<section class="rg-services" id="services">
+  <div class="rg-wrap">
+    <div class="rg-services__head">
+      <h2 class="rg-h2">{keepShortWords(services.title)}</h2>
+      <span class="rg-flashing" aria-hidden="true"></span>
+      <p class="rg-lead">{keepShortWords(services.lead)}</p>
+    </div>
+    <ul class="rg-services__grid">
+      {services.items.map((item) => (
+        <li class="rg-service">
+          <a class="rg-service__link" href={item.href}>
+            <span class="rg-service__media">
+              <img src={item.image.src} alt={item.image.alt} width="1536" height="1024" loading="lazy" decoding="async" />
+              <span class="rg-service__price rg-num">{item.priceFrom}</span>
+            </span>
+            <div class="rg-service__body">
+              <h3 class="rg-h3">{item.name}</h3>
+              <span class="rg-service__text">{keepShortWords(item.benefit)}</span>
+            </div>
+            <span class="rg-round rg-service__go" aria-hidden="true"><RidgeIcon name="arrow" size={18} /></span>
+          </a>
+        </li>
+      ))}
+    </ul>
+  </div>
+</section>

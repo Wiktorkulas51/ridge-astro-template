@@ -1,0 +1,22 @@
+{
+  "title": "Dach, który przetrwa następne 50 zim",
+  "description": "Wymieniamy i naprawiamy dachy w Rzeszowie i na Podkarpaciu. Przed rozpoczęciem prac otrzymują Państwo pisemną wycenę.",
+  "primaryCta": {
+    "label": "Bezpłatna wycena",
+    "href": "/contact/"
+  },
+  "secondaryCta": {
+    "label": "Zobacz realizacje",
+    "href": "/work/"
+  },
+  "rating": {
+    "score": "4,9",
+    "label": "średnia z 127 opinii"
+  },
+  "image": {
+    "src": "/images/demo/hero-roofers.webp",
+    "alt": "Dekarze przy pracy na domu jednorodzinnym",
+    "placeholder": "Miejsce na zdjęcie, 4:5. Dekarze przy pracy na domu jednorodzinnym."
+  },
+  "imageNote": "Wymiana pokrycia, naprawy, rynny i okna dachowe"
+}

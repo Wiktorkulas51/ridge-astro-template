@@ -1,0 +1,40 @@
+{
+  "title": "Dekarstwo i blacharstwo, od jednej ekipy",
+  "description": "Można wybrać jedną usługę albo połączyć kilka. Każda zaczyna się od oględzin i pisemnej wyceny.",
+  "link": {
+    "label": "Wszystkie usługi",
+    "href": "/services/"
+  },
+  "items": [
+    {
+      "title": "Wymiana pokrycia",
+      "description": "Nowa dachówka albo blacha, z nową membraną, łatami i obróbkami.",
+      "href": "/services/roof-replacement/",
+      "image": {
+        "src": "/images/demo/service-tile.webp",
+        "alt": "Dachówka ceramiczna na nowym dachu",
+        "placeholder": "Miejsce na zdjęcie, 4:3. Wymiana pokrycia w trakcie realizacji."
+      }
+    },
+    {
+      "title": "Naprawy dachu",
+      "description": "Znajdujemy miejsce, przez które wchodzi woda, i usuwamy przyczynę, a nie tylko plamę.",
+      "href": "/services/roof-repairs/",
+      "image": {
+        "src": "/images/demo/service-repairs.webp",
+        "alt": "Dekarz sprawdza uszkodzone pokrycie",
+        "placeholder": "Miejsce na zdjęcie, 4:3. Naprawa w trakcie realizacji."
+      }
+    },
+    {
+      "title": "Rynny i okna dachowe",
+      "description": "Rynny, obróbki blacharskie i okna dachowe montowane z pełną szczelnością.",
+      "href": "/services/gutters-and-roof-windows/",
+      "image": {
+        "src": "/images/demo/service-gutters.webp",
+        "alt": "Rynna na elewacji domu",
+        "placeholder": "Miejsce na zdjęcie, 4:3. Montaż rynny w trakcie realizacji."
+      }
+    }
+  ]
+}

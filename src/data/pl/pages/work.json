@@ -1,0 +1,93 @@
+{
+  "seo": {
+    "title": "Realizacje",
+    "description": "Ostatnie realizacje dachów, rynien i okien dachowych na Podkarpaciu, z zakresem, materiałem i czasem prac."
+  },
+  "label": "Realizacje",
+  "heroImage": {
+    "alt": "Ukończony dach domu jednorodzinnego na Podkarpaciu"
+  },
+  "tagline": "Realizacje",
+  "title": "Ostatnie zlecenia, z zakresem i czasem prac.",
+  "lead": "Wybór zleceń z ostatnich dwóch lat. Każde pokazuje miejscowość, powierzchnię, materiał i to, ile dni ekipa pracowała na budowie.",
+  "sections": [
+    {
+      "heading": "Co pokazujemy",
+      "body": "Zlecenia z ostatnich dwóch lat, z zakresem, powierzchnią i czasem, tak jak zapisano je w wycenie."
+    },
+    {
+      "heading": "Prywatność klientów",
+      "body": "Podajemy tylko miejscowość, bez adresu, żeby chronić prywatność właścicieli domu."
+    },
+    {
+      "heading": "Co dalej",
+      "body": "Potrzebują Państwo podobnego dachu? Prosimy opisać zlecenie, a odpiszemy z wyceną w ciągu 48 godzin."
+    }
+  ],
+  "cta": {
+    "label": "Bezpłatna wycena",
+    "href": "/contact/"
+  },
+  "items": [
+    {
+      "town": "Tyczyn",
+      "title": "Nowy dom z antracytową dachówką na czterospadowym dachu.",
+      "scope": "Pokrycie czterospadowego dachu nowego domu, obróbki przy kominie i okno dachowe.",
+      "material": "Dachówka antracytowa",
+      "area": "210 m²",
+      "duration": "6 dni",
+      "year": "2025",
+      "image": { "src": "/images/demo/project-tyczyn.webp", "alt": "Nowy dom z antracytową dachówką czterospadową w Tyczynie" }
+    },
+    {
+      "town": "Łańcut",
+      "title": "Nowy niski dach z grafitowej blachodachówki na domu z lat 80.",
+      "scope": "Nowe łaty i pokrycie z grafitowej blachodachówki, z obróbkami przy okapie i szczytach.",
+      "material": "Grafitowa blachodachówka",
+      "area": "165 m²",
+      "duration": "4 dni",
+      "year": "2025",
+      "image": { "src": "/images/demo/project-lancut.webp", "alt": "Dom z lat 80. z nowym niskim dachem z grafitowej blachodachówki w Łańcucie" }
+    },
+    {
+      "town": "Krosno",
+      "title": "Nowe pokrycie z ceglastej dachówki i dwa okna dachowe.",
+      "scope": "Pokrycie z ceramicznej dachówki w kolorze ceglastym, obróbki i dwa okna dachowe.",
+      "material": "Dachówka ceramiczna ceglasta, okna dachowe",
+      "area": "160 m²",
+      "duration": "6 dni",
+      "year": "2026",
+      "image": { "src": "/images/demo/project-krosno.webp", "alt": "Dom z ceglastą dachówką i dwoma oknami dachowymi w Krośnie" }
+    },
+    {
+      "town": "Dębica",
+      "title": "Grafitowa blacha na rąbek na nowoczesnym domu parterowym.",
+      "scope": "Montaż grafitowej blachy na rąbek na całej połaci, nowe obróbki przy ścianach i kalenicy.",
+      "material": "Blacha na rąbek, grafit",
+      "area": "190 m²",
+      "duration": "5 dni",
+      "year": "2026",
+      "image": { "src": "/images/demo/project-debica.webp", "alt": "Nowoczesny dom parterowy z grafitową blachą na rąbek w Dębicy" }
+    },
+    {
+      "town": "Strzyżów",
+      "title": "Nowe pokrycie z ceglastej dachówki ceramicznej.",
+      "scope": "Układanie dachówki ceramicznej na łatach, z przycinaniem przy krawędziach i obróbkami.",
+      "material": "Dachówka ceramiczna ceglasta",
+      "area": "32 m²",
+      "duration": "3 dni",
+      "year": "2025",
+      "image": { "src": "/images/demo/project-strzyzow.webp", "alt": "Dom z ceglastą dachówką ceramiczną w Strzyżowie" }
+    },
+    {
+      "town": "Jasło",
+      "title": "Grafitowa blacha na rąbek na dachu dwuspadowym.",
+      "scope": "Montaż grafitowej blachy na rąbek na połaciach domu, z obróbkami przy kalenicy i okapie.",
+      "material": "Blacha na rąbek, grafit",
+      "area": "95 m²",
+      "duration": "3 dni",
+      "year": "2025",
+      "image": { "src": "/images/demo/project-jaslo.webp", "alt": "Dom z grafitową blachą na rąbek w Jaśle" }
+    }
+  ]
+}

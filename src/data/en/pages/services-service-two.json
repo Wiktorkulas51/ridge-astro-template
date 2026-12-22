@@ -1,0 +1,92 @@
+{
+  "seo": {
+    "title": "Roof Repairs and Leak Inspections | Ridge Roofing Rzeszów",
+    "description": "Leak repairs and roof inspections in Rzeszów and the Podkarpackie region. We find the point where water gets in, fix it and send a written quote."
+  },
+  "label": "Roof repairs",
+  "heroImage": {
+    "alt": "Roofer checking damaged roofing",
+    "note": "Inspection from PLN 300"
+  },
+  "tagline": "Services, roof repairs",
+  "title": "Leak repairs and roof inspections that find the cause.",
+  "lead": "We find the point where water gets in and fix it, so the leak does not come back. Every repair comes with a written description of what we did.",
+  "sections": [
+    {
+      "heading": "Inspection and measurement",
+      "body": "We go onto the roof and into the attic. We check battens, membrane, chimneys, gutters and seals, and photograph every spot that raises doubts."
+    },
+    {
+      "heading": "Targeted repair",
+      "body": "We replace damaged tiles, flashings and seals. If the cause is in the roof plane, we say so plainly and show you the scope of the repair."
+    },
+    {
+      "heading": "Record and warranty",
+      "body": "After the repair you get a report with a description of the work and photos. The labour is under warranty, and the materials carry the manufacturer's warranty."
+    }
+  ],
+  "cta": {
+    "label": "Book an inspection",
+    "href": "/contact/"
+  },
+  "hero": {
+    "title": "A leak that keeps coming back? We look for the cause",
+    "lead": "We check the roof plane, the flashings and the ventilation, then repair what actually lets the water in. You get an inspection report with photos.",
+    "image": {
+      "src": "/images/demo/service-repairs.webp",
+      "alt": "Roofer checking damaged roofing"
+    },
+    "facts": [
+      { "label": "Lead time", "value": "1 to 3 days" },
+      { "label": "Price from", "value": "PLN 450 repair, PLN 300 inspection" },
+      { "label": "Warranty", "value": "15 years" }
+    ]
+  },
+  "intro": [
+    "Most leaks start at chimneys, ridges, dormers and wherever pipes or cables pass through the roof. Before we repair anything, we find the exact point where water gets in.",
+    "A roof inspection starts at PLN 300 and includes a report with descriptions and photos. If a repair is needed, you get a written quote within 48 hours."
+  ],
+  "materialsTable": {
+    "title": "Repair work and materials",
+    "columns": ["Service", "Durability", "Price from", "Lead time"],
+    "rows": [
+      ["Sealing chimneys and flashings", "15 to 20 years", "from PLN 450", "1 day"],
+      ["Replacing single tiles", "depends on the material", "from PLN 45 each", "1 day"],
+      ["Membrane at the leak point", "20 to 25 years", "from PLN 450", "1 to 2 days"],
+      ["Roof inspection with a report", "one-off", "from PLN 300", "2 to 3 hours"],
+      ["Repair of a dormer or ridge", "15 to 20 years", "from PLN 800", "2 to 3 days"]
+    ]
+  },
+  "scope": {
+    "title": "What the repair covers",
+    "items": [
+      "Roof inspection with a written description and photos",
+      "Replacement of damaged tiles and flashings",
+      "Sealing of chimneys, ridges and dormers",
+      "Repair of the membrane and battens at the leak point",
+      "Removal of the moisture source in the attic",
+      "Repair report and labour warranty"
+    ]
+  },
+  "faq": {
+    "title": "Frequently asked questions",
+    "items": [
+      {
+        "question": "Should I have the roof checked after a storm?",
+        "answer": "Yes, especially after hail or strong wind. Some damage only shows from the attic, and a small leak can go unnoticed for months."
+      },
+      {
+        "question": "Is it enough to fill the gap with sealant?",
+        "answer": "Sealant or foam works for a while. If the cause is an aged membrane or a badly made flashing, the water comes back. We fix the cause and tell you if a cheaper option will not last."
+      },
+      {
+        "question": "How much does a leak repair cost?",
+        "answer": "The most common repairs start at PLN 450. We give the exact price after the inspection, in a written quote."
+      },
+      {
+        "question": "Do you work when it is raining?",
+        "answer": "We do not start work during rain or strong wind, because it raises the risk. We agree on the repair date with you and fit it to the weather."
+      }
+    ]
+  }
+}

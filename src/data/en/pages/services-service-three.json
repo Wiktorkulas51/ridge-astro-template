@@ -1,0 +1,92 @@
+{
+  "seo": {
+    "title": "Gutters and Roof Windows in Rzeszów | Ridge Roofing",
+    "description": "Gutters, metal flashings and roof windows fitted in Rzeszów and the Podkarpackie region. Written quote in 48 hours and a 15-year labour warranty."
+  },
+  "label": "Gutters and roof windows",
+  "heroImage": {
+    "alt": "New aluminium gutter on a house",
+    "note": "Gutters from PLN 95/running m"
+  },
+  "tagline": "Services, gutters and roof windows",
+  "title": "Gutters and roof windows that stay watertight.",
+  "lead": "Water should leave the roof far from the walls, and a roof window should stay dry all year. We fit both, with the flashings made on site.",
+  "sections": [
+    {
+      "heading": "Gutters and downpipes",
+      "body": "We choose a 125 or 150 mm system for the roof area. We set the fall at 0.5% and the brackets at about 50 cm, so the water does not stand in the gutter in winter."
+    },
+    {
+      "heading": "Metal flashings",
+      "body": "Chimneys, gable walls and roof penetrations are the most common source of leaks. We make the flashings from coated sheet on site, fitted to the roofing."
+    },
+    {
+      "heading": "Roof windows",
+      "body": "We fit windows with a flashing kit, cut the battens to measure and insulate around the window. After fitting we check the seal in the rain."
+    }
+  ],
+  "cta": {
+    "label": "Book a quote",
+    "href": "/contact/"
+  },
+  "hero": {
+    "title": "Gutters and roof windows that keep water out at the edge",
+    "lead": "We size the gutters to your roof area, and we fit roof windows with a kit and flashing that keep the water out at the roof plane.",
+    "image": {
+      "src": "/images/demo/service-gutters.webp",
+      "alt": "Gutter fitting on a house facade"
+    },
+    "facts": [
+      { "label": "Lead time", "value": "1 to 3 days" },
+      { "label": "Price from", "value": "PLN 95/running m gutters, PLN 1,400 per window" },
+      { "label": "Warranty", "value": "15 years" }
+    ]
+  },
+  "intro": [
+    "Gutters and flashings are the part of the roof people tend to overlook during construction, yet they decide whether the facade and the foundations stay dry. We fit them with a roof replacement or on their own, if the roof itself is in good condition.",
+    "A roof window needs the battens cut exactly and a flashing done properly. A mistake there shows up only after the first rains, so we fit windows only with a flashing kit and full flashing."
+  ],
+  "materialsTable": {
+    "title": "Gutters, flashings and windows",
+    "columns": ["Material", "Durability", "Price from", "Lead time"],
+    "rows": [
+      ["Galvanised steel gutters", "30 to 40 years", "from PLN 95/running m", "1 to 2 days"],
+      ["Aluminium gutters", "40 years or more", "from PLN 120/running m", "1 to 2 days"],
+      ["Flashings from coated sheet", "25 to 30 years", "from PLN 85/running m", "part of the installation"],
+      ["Standard roof window", "30 years or more", "from PLN 1,400 each", "1 day"],
+      ["Roof window with a blind", "30 years or more", "from PLN 2,200 each", "1 day"]
+    ]
+  },
+  "scope": {
+    "title": "What the installation covers",
+    "items": [
+      "Removal of the old gutters and downpipes",
+      "Gutter fitting with brackets and the right fall",
+      "Flashings at chimneys, walls and roof penetrations",
+      "Cutting the battens and fitting the roof window with a kit",
+      "Insulation and finish around the window",
+      "Water test after rain and a protocol"
+    ]
+  },
+  "faq": {
+    "title": "Frequently asked questions",
+    "items": [
+      {
+        "question": "Which gutter profile should I choose?",
+        "answer": "A typical house with a pitched roof is fine with 125 mm. For a large roof plane or a windy site we use 150 mm. We calculate the size from the roof area."
+      },
+      {
+        "question": "Should a roof window be replaced together with the roofing?",
+        "answer": "It does not have to be, but it is a good moment. During a roofing replacement the flashing kit is easy to renew, and the labour costs less than a separate fitting."
+      },
+      {
+        "question": "Why are the flashings listed separately in the quote?",
+        "answer": "Because they are the most common source of leaks. We show them separately, so you can see what you pay for, not just a total."
+      },
+      {
+        "question": "Can you fit gutters to a roof that already has roofing?",
+        "answer": "Yes, without replacing the roofing. We check the brackets and the fall. If a gutter section is bent, we suggest replacing that run."
+      }
+    ]
+  }
+}

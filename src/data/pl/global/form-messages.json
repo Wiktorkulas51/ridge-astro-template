@@ -1,0 +1,66 @@
+{
+  "submitLabel": "Wyślij wiadomość",
+  "submittingLabel": "Wysyłanie...",
+  "loadingTitle": "Wysyłamy Państwa wiadomość",
+  "loadingMessage": "Proszę chwilę poczekać, formularz jest właśnie wysyłany.",
+  "successTitle": "Wiadomość wysłana",
+  "errorTitle": "Nie udało się wysłać wiadomości",
+  "resetLabel": "Wyślij kolejną wiadomość",
+  "retryLabel": "Spróbuj ponownie",
+  "successMessage": "Dziękujemy. Odezwiemy się wkrótce.",
+  "errorMessage": "Coś poszło nie tak. Proszę spróbować ponownie później.",
+  "networkError": "Wystąpił błąd sieci. Proszę sprawdzić połączenie i spróbować ponownie.",
+  "privacyNote": "Wysłanie formularza oznacza zgodę na kontakt i zapoznanie się z polityką prywatności.",
+  "privacyLinkLabel": "polityką prywatności",
+  "privacyHref": "/privacy-policy/",
+  "heading": "Wiadomość do nas",
+  "intro": "Prosimy opisać dach i problem, np. przeciek albo planowaną wymianę. Odpowiadamy w ciągu jednego dnia roboczego.",
+  "endpoint": "",
+  "demoMessage": "Dziękujemy za wiadomość. Formularz nie ma jeszcze podłączonego odbiorcy, więc nic nie zostało wysłane.",
+  "validation": {
+    "required": "Uzupełnij to pole.",
+    "email": "Wpisz poprawny adres e-mail.",
+    "invalid": "Sprawdź wartość w tym polu."
+  },
+  "serviceField": {
+    "name": "service",
+    "label": "Usługa",
+    "placeholder": "Wybór usługi",
+    "otherOption": "Coś innego"
+  },
+  "rodoConsent": "Wysłanie formularza oznacza zgodę na kontakt i zapoznanie się z",
+  "defaultFields": [
+    {
+      "name": "name",
+      "label": "Imię i nazwisko",
+      "type": "text",
+      "required": true,
+      "placeholder": "Jan Kowalski",
+      "autoComplete": "name"
+    },
+    {
+      "name": "phone",
+      "label": "Telefon",
+      "type": "tel",
+      "required": false,
+      "placeholder": "+48 17 000 00 00",
+      "autoComplete": "tel"
+    },
+    {
+      "name": "email",
+      "label": "E-mail",
+      "type": "email",
+      "required": true,
+      "placeholder": "jan.kowalski@gmail.com",
+      "autoComplete": "email"
+    },
+    {
+      "name": "message",
+      "label": "Wiadomość",
+      "type": "textarea",
+      "required": true,
+      "placeholder": "Opis dachu: wielkość, materiał i co się dzieje.",
+      "rows": 5
+    }
+  ]
+}

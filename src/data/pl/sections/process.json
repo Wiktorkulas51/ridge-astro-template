@@ -1,0 +1,18 @@
+{
+  "title": "Od oględzin do odbioru dachu",
+  "description": "Pięć kroków, jeden punkt kontaktu i cena, którą znają Państwo przed rozpoczęciem prac.",
+  "steps": [
+    {
+      "title": "Oględziny",
+      "description": "Przyjeżdżamy, sprawdzamy dach z zewnątrz i z poddasza oraz mierzymy połać."
+    },
+    {
+      "title": "Pisemna wycena w 48 h",
+      "description": "Otrzymują Państwo zakres, materiał i cenę na papierze, bez ukrytych kosztów."
+    },
+    {
+      "title": "Montaż i odbiór",
+      "description": "Ekipa pracuje według uzgodnionego harmonogramu, a na końcu otrzymują Państwo gwarancję na piśmie."
+    }
+  ]
+}

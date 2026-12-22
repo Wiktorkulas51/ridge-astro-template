@@ -1,0 +1,24 @@
+{
+  "title": "Co mówią klienci",
+  "rating": {
+    "score": "4,9",
+    "label": "średnia z 127 opinii"
+  },
+  "items": [
+    {
+      "quote": "Dach wymieniliśmy w sześć dni, a ekipa po sobie sprzątała. Kwota w umowie zgadzała się co do złotówki.",
+      "author": "Marek K.",
+      "role": "Wymiana pokrycia, Tyczyn"
+    },
+    {
+      "quote": "Zadzwoniłam w czwartek, oględziny były w poniedziałek, a wycena przyszła w ciągu 48 godzin. Kierownik pokazał mi każdy element przed odbiorem.",
+      "author": "Anna W.",
+      "role": "Blachodachówka, Łańcut"
+    },
+    {
+      "quote": "Przeciek, który męczył nas od dwóch zim, znaleźli w godzinę. Naprawa była porządna, a gwarancja jest na piśmie.",
+      "author": "Jan S.",
+      "role": "Naprawy i przeglądy, Krosno"
+    }
+  ]
+}

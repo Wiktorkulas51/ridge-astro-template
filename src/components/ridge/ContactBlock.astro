@@ -1,0 +1,59 @@
+---
+// Kontakt jako dwie karty obok siebie: łupkowa z telefonem, bo przy przecieku odbiorca dzwoni,
+// i jasna z formularzem oględzin. Łupkowa ma górę ściętą jak połać, tak jak karty usług.
+import { getContent } from '@data';
+import { getLocale } from '@/i18n/config';
+import RidgeIcon from './RidgeIcon.astro';
+import ContactForm from '@components/ui/molecules/ContactForm.astro';
+import { keepShortWords } from '@utils/typography';
+
+interface Props {
+  ridge?: boolean;
+  title?: string;
+  lead?: string;
+}
+
+const locale = getLocale(Astro);
+const { home, company } = getContent(locale);
+const contact = home.contact;
+const { ridge = true, title = contact.title, lead = contact.lead } = Astro.props;
+const phoneHref = `tel:${company.phone.replace(/[^\d+]/g, '')}`;
+---
+
+<section class:list={['rg-contact', { 'rg-contact--flush': !ridge }]} id="contact">
+  <div class="rg-wrap rg-contact__grid">
+    <div class="rg-contact__info rg-on-slate">
+      <h2 class="rg-h2">{keepShortWords(title)}</h2>
+      <span class="rg-flashing" aria-hidden="true"></span>
+      <p class="rg-lead">{keepShortWords(lead)}</p>
+      <a class="rg-contact__phone" href={phoneHref}>
+        <span class="rg-contact__phone-icon"><RidgeIcon name="phone" size={22} /></span>
+        <span>
+          <span class="rg-contact__label">{contact.phoneLabel}</span>
+          <span class="rg-contact__number rg-num">{company.phone}</span>
+        </span>
+      </a>
+      <dl class="rg-contact__list">
+        <div>
+          <dt><RidgeIcon name="clock" size={18} />{contact.hoursLabel}</dt>
+          <dd>
+            {contact.hours.map((row) => (
+              <span class="rg-contact__hours"><span>{row.days}</span><span class="rg-num">{row.time}</span></span>
+            ))}
+          </dd>
+        </div>
+        <div>
+          <dt><RidgeIcon name="mail" size={18} />{contact.emailLabel}</dt>
+          <dd><a class="rg-link" href={`mailto:${company.email}`}>{company.email}</a></dd>
+        </div>
+        <div>
+          <dt><RidgeIcon name="pin" size={18} />{contact.addressLabel}</dt>
+          <dd>{company.address}, {company.zipCode} {company.city}<br /><span class="rg-contact__area">{contact.area}</span></dd>
+        </div>
+      </dl>
+    </div>
+    <div class="rg-contact__form">
+      <ContactForm />
+    </div>
+  </div>
+</section>

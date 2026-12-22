@@ -1,0 +1,92 @@
+{
+  "seo": {
+    "title": "Naprawy dachu i przeglądy",
+    "description": "Naprawy przecieków, przeglądy dachów i usuwanie przyczyn wilgoci w Rzeszowie i na Podkarpaciu. Wycena po oględzinach."
+  },
+  "label": "Naprawy i przeglądy",
+  "heroImage": {
+    "alt": "Dekarz sprawdza uszkodzone pokrycie dachu",
+    "note": "Przegląd od 300 zł"
+  },
+  "tagline": "Usługi, naprawy dachu",
+  "title": "Naprawy przecieków i przeglądy, które znajdują przyczynę.",
+  "lead": "Szukamy miejsca, przez które wchodzi woda, zamiast zalepiać objaw. Każda naprawa ma pisemny opis tego, co zrobiliśmy.",
+  "sections": [
+    {
+      "heading": "Przegląd i pomiar",
+      "body": "Wchodzimy na dach i na poddasze. Sprawdzamy łaty, membranę, kominy, rynny i uszczelnienia. Fotografujemy każde miejsce, które budzi wątpliwości."
+    },
+    {
+      "heading": "Naprawa punktowa",
+      "body": "Wymieniamy uszkodzone dachówki, obróbki i uszczelnienia. Jeśli przyczyna leży w połaci, mówimy to wprost i pokazujemy zakres naprawy."
+    },
+    {
+      "heading": "Protokół i gwarancja",
+      "body": "Po naprawie otrzymują Państwo protokół z opisem prac i zdjęciami. Robociznę gwarantujemy, a materiały mają gwarancję producenta."
+    }
+  ],
+  "cta": {
+    "label": "Umów przegląd",
+    "href": "/contact/"
+  },
+  "hero": {
+    "title": "Przeciek wraca? Szukamy przyczyny",
+    "lead": "Sprawdzamy połać, obróbki i wentylację, a potem naprawiamy to, co faktycznie przepuszcza wodę. Otrzymują Państwo protokół z przeglądu i zdjęcia.",
+    "image": {
+      "src": "/images/demo/service-repairs.webp",
+      "alt": "Dekarz sprawdza uszkodzone pokrycie"
+    },
+    "facts": [
+      { "label": "Czas realizacji", "value": "1 do 3 dni" },
+      { "label": "Cena od", "value": "450 zł naprawa, 300 zł przegląd" },
+      { "label": "Gwarancja", "value": "15 lat" }
+    ]
+  },
+  "intro": [
+    "Większość przecieków to nie dziury w dachówce, tylko kominy, kalenice, lukarny i miejsca, gdzie przez dach przechodzą rury i kable. Zanim cokolwiek naprawimy, znajdujemy punkt, w którym woda faktycznie wchodzi.",
+    "Przegląd dachu kosztuje od 300 zł i obejmuje protokół z opisem i zdjęciami. Jeśli naprawa jest potrzebna, otrzymują Państwo pisemną wycenę w ciągu 48 godzin."
+  ],
+  "materialsTable": {
+    "title": "Naprawy i materiały",
+    "columns": ["Usługa", "Trwałość", "Cena od", "Czas realizacji"],
+    "rows": [
+      ["Uszczelnienie kominów i obróbek", "15 do 20 lat", "450 zł", "1 dzień"],
+      ["Wymiana pojedynczych dachówek", "zależna od materiału", "45 zł za sztukę", "1 dzień"],
+      ["Membrana w miejscu przecieku", "20 do 25 lat", "450 zł", "1 do 2 dni"],
+      ["Przegląd dachu z protokołem", "jednorazowo", "300 zł", "2 do 3 godz."],
+      ["Naprawa lukarny lub kalenicy", "15 do 20 lat", "800 zł", "2 do 3 dni"]
+    ]
+  },
+  "scope": {
+    "title": "Co obejmuje naprawa",
+    "items": [
+      "Przegląd dachu z pisemnym opisem i zdjęciami",
+      "Wymiana uszkodzonych dachówek i obróbek",
+      "Uszczelnienie kominów, kalenic i lukarn",
+      "Naprawa membrany i łat w miejscu przecieku",
+      "Usunięcie źródła wilgoci na poddaszu",
+      "Protokół z naprawy i gwarancja na robociznę"
+    ]
+  },
+  "faq": {
+    "title": "Najczęstsze pytania",
+    "items": [
+      {
+        "question": "Czy po burzy trzeba sprawdzić dach?",
+        "answer": "Tak, szczególnie po gradobiciu lub silnym wietrze. Część uszkodzeń widać dopiero z poddasza, a niewielki przeciek może zostać niezauważony przez miesiące."
+      },
+      {
+        "question": "Czy wystarczy zalepić szczelinę?",
+        "answer": "Silikon lub pianka działają chwilowo. Jeśli przyczyną jest zużyta membrana albo źle wykonana obróbka, woda wróci. Naprawiamy przyczynę i mówimy, jeśli tańsze rozwiązanie nie wytrzyma."
+      },
+      {
+        "question": "Ile kosztuje naprawa przecieku?",
+        "answer": "Najczęstsze naprawy zaczynają się od 450 zł. Dokładną cenę podajemy po oględzinach, w pisemnej wycenie."
+      },
+      {
+        "question": "Czy ekipa pracuje w czasie deszczu?",
+        "answer": "Nie zaczynamy prac przy opadach ani silnym wietrze, bo to zwiększa ryzyko. Termin naprawy ustalamy z Państwem i dopasowujemy do pogody."
+      }
+    ]
+  }
+}

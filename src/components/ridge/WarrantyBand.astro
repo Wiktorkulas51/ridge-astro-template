@@ -1,0 +1,42 @@
+---
+// Gwarancja i materiały odpowiadają na strach przed fuszerką. Liczba lat gwarancji jest tu treścią,
+// nie ozdobą, więc stoi duża obok zasad. Marki pokryć to jedno zdanie, bo pas nazw wyglądał jak zastępcze logotypy.
+// Why: the promises read as one written warranty sheet with ruled rows, not four look-alike icon cards.
+import { getContent } from '@data';
+import { getLocale } from '@/i18n/config';
+import RidgeIcon from './RidgeIcon.astro';
+import { keepShortWords } from '@utils/typography';
+
+const locale = getLocale(Astro);
+const { home } = getContent(locale);
+const warranty = home.warranty;
+const icons = ['shield', 'ruler', 'layers', 'check'] as const;
+---
+
+<section class="rg-warranty" id="warranty">
+  <div class="rg-wrap rg-warranty__grid">
+    <div class="rg-warranty__head">
+      <p class="rg-warranty__years">
+        <span class="rg-display">{warranty.years}</span>
+        <span class="rg-warranty__years-label">{warranty.yearsLabel}</span>
+      </p>
+      <h2 class="rg-h2">{keepShortWords(warranty.title)}</h2>
+      <span class="rg-flashing" aria-hidden="true"></span>
+      <p class="rg-lead">{keepShortWords(warranty.lead)}</p>
+      <p class="rg-warranty__materials">
+        <strong>{warranty.materials.title}:</strong> {warranty.materials.brands.join(', ')}.
+      </p>
+    </div>
+    <ul class="rg-warranty__sheet">
+      {warranty.points.map((point, index) => (
+        <li class="rg-warranty__row">
+          <span class="rg-warranty__mark"><RidgeIcon name={icons[index % icons.length]} size={22} /></span>
+          <div class="rg-warranty__row-text">
+            <h3 class="rg-h3">{point.title}</h3>
+            <p>{keepShortWords(point.text)}</p>
+          </div>
+        </li>
+      ))}
+    </ul>
+  </div>
+</section>

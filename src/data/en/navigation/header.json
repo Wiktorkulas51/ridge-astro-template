@@ -1,0 +1,95 @@
+{
+  "items": [
+    {
+      "label": "About",
+      "href": "/about/"
+    },
+    {
+      "label": "Services",
+      "href": "/services/",
+      "children": [
+        {
+          "label": "Clay and concrete tiles",
+          "href": "/services/roof-replacement/",
+          "description": "A durable roof with the manufacturer's warranty and our labour guarantee.",
+          "image": {
+            "src": "/images/demo/service-tile.webp",
+            "alt": "Clay roof tiles"
+          }
+        },
+        {
+          "label": "Metal tile sheets",
+          "href": "/services/roof-replacement/",
+          "description": "A light roof, a quick installation and less load on the structure.",
+          "image": {
+            "src": "/images/demo/service-metal.webp",
+            "alt": "Metal tile sheets"
+          }
+        },
+        {
+          "label": "Felt and flat roofs",
+          "href": "/services/roof-replacement/",
+          "description": "Watertight waterproofing for garages, canopies and flat roofs.",
+          "image": {
+            "src": "/images/demo/service-flat.webp",
+            "alt": "Flat roof covered with felt"
+          }
+        },
+        {
+          "label": "Gutters and flashings",
+          "href": "/services/gutters-and-roof-windows/",
+          "description": "Water taken away from walls and foundations, with no leaks at the chimney.",
+          "image": {
+            "src": "/images/demo/service-gutters.webp",
+            "alt": "Gutter on a house facade"
+          }
+        },
+        {
+          "label": "Roof windows",
+          "href": "/services/gutters-and-roof-windows/",
+          "description": "Installation with a flashing kit that keeps water out at the roof edge.",
+          "image": {
+            "src": "/images/demo/service-windows.webp",
+            "alt": "Roof window in an attic"
+          }
+        },
+        {
+          "label": "Repairs and inspections",
+          "href": "/services/roof-repairs/",
+          "description": "We find the cause of a leak and fix it for good.",
+          "image": {
+            "src": "/images/demo/service-repairs.webp",
+            "alt": "Roofer checking damaged roofing"
+          }
+        }
+      ]
+    },
+    {
+      "label": "Work",
+      "href": "/work/"
+    },
+    {
+      "label": "Contact",
+      "href": "/contact/"
+    }
+  ],
+  "cta": {
+    "label": "Free quote",
+    "href": "/contact/",
+    "hoverLabel": "Book an inspection"
+  },
+  "aria": {
+    "menuOpen": "Open navigation menu",
+    "menuClose": "Close navigation menu",
+    "menuExpand": "Expand submenu",
+    "navMain": "Main navigation",
+    "drawer": "Navigation menu",
+    "language": "Language",
+    "skip": "Skip to content"
+  },
+  "megaAside": {
+    "title": "Leaking roof?",
+    "text": "Call us. In an emergency we secure the roof within 48 hours.",
+    "allLabel": "All services"
+  }
+}

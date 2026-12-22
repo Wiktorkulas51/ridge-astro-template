@@ -1,0 +1,413 @@
+{
+  "hero": {
+    "title": "A roof built for 50 winters",
+    "lead": "We replace and repair roofs in Rzeszów and across the Podkarpackie region. Every job starts with a written quote, and we guarantee the labour for 15 years.",
+    "primaryCta": {
+      "label": "Free quote",
+      "href": "/contact/"
+    },
+    "secondaryCta": {
+      "label": "Leaking roof? Call us",
+      "href": "tel:+48178534216"
+    },
+    "estimateLink": {
+      "label": "Check the price for your roof",
+      "href": "#estimate"
+    },
+    "image": {
+      "src": "/images/demo/hero-roofers.webp",
+      "alt": "Roofers laying tiles on a family house"
+    },
+    "tags": [
+      {
+        "label": "15-year warranty"
+      },
+      {
+        "label": "Quote within 48 h"
+      },
+      {
+        "label": "Local crew from Rzeszów"
+      }
+    ],
+    "rating": {
+      "score": "4.9",
+      "count": "127",
+      "label": "reviews on Google",
+      "initials": [
+        "MK",
+        "AW",
+        "JS"
+      ]
+    }
+  },
+  "layers": {
+    "title": "What a good roof is made of",
+    "lead": "A cross-section of the roof, from the bottom up. Each layer has a different job, and leaks usually start where nobody looks.",
+    "items": [
+      {
+        "id": "rafters",
+        "name": "Rafters",
+        "what": "We check the structure and replace rotten or weakened elements. New rafters are protected against damp and pests.",
+        "material": "Dry structural timber C24, pressure impregnated",
+        "priceFrom": "from PLN 120/m²",
+        "time": "2 to 4 days",
+        "note": "We replace parts only after the inspection, never by guesswork."
+      },
+      {
+        "id": "membrane",
+        "name": "Membrane",
+        "what": "The underlay protects the structure from wind and moisture from outside, while letting water vapour escape from inside.",
+        "material": "Breathable roof membrane",
+        "priceFrom": "from PLN 25/m²",
+        "time": "1 day",
+        "note": "We lay it without wrinkles, with a 10 cm overlap."
+      },
+      {
+        "id": "battens",
+        "name": "Battens and counter-battens",
+        "what": "They create a ventilation gap under the roofing and a load-bearing grid for the tiles or metal sheets.",
+        "material": "Pine battens, spacing matched to the roofing",
+        "priceFrom": "from PLN 18/m²",
+        "time": "1 day",
+        "note": "Ventilation under the roofing stops condensation from forming."
+      },
+      {
+        "id": "roofing",
+        "name": "Roofing",
+        "what": "Clay or concrete tiles, metal tile sheets or standing seam metal. We choose the material for your roof pitch and the wind in your area.",
+        "material": "Clay or concrete tiles, metal tile sheets, standing seam metal",
+        "priceFrom": "from PLN 180/m²",
+        "time": "3 to 6 days",
+        "note": "The material carries the manufacturer's warranty, and we guarantee the labour."
+      },
+      {
+        "id": "flashings",
+        "name": "Metal flashings",
+        "what": "Chimneys, ridges and roof penetrations are the most common sources of leaks. We make them from coated or titanium-zinc sheet.",
+        "material": "Coated or titanium-zinc sheet",
+        "priceFrom": "from PLN 85/running m",
+        "time": "part of the installation",
+        "note": "Sealing the chimney is included in the roofing price."
+      },
+      {
+        "id": "gutters",
+        "name": "Gutters and downpipes",
+        "what": "They carry rainwater away from the foundations. We match the profile to the roof area.",
+        "material": "Steel or aluminium gutters, 125 or 150 mm system",
+        "priceFrom": "from PLN 95/running m",
+        "time": "1 to 2 days",
+        "note": "A 0.5% fall stops water standing in the gutter in winter."
+      }
+    ],
+    "footnote": "Indicative prices, gross, including material and labour. We prepare the written quote after the inspection.",
+    "labels": {
+      "material": "Material",
+      "price": "Price from",
+      "time": "Time"
+    },
+    "cta": {
+      "label": "Ask for a quote",
+      "href": "/contact/"
+    }
+  },
+  "estimator": {
+    "title": "How much will your roof cost?",
+    "lead": "Move the slider to your roof area and choose the scope. You will see a price range before you call us.",
+    "area": { "label": "Roof area", "unit": "m²", "min": 60, "max": 400, "step": 10, "initial": 160 },
+    "scopeLabel": "Scope of work",
+    "scopes": [
+      { "id": "full", "label": "New roof, all layers", "rateMin": 330, "rateMax": 430 },
+      { "id": "roofing", "label": "New roofing only", "rateMin": 230, "rateMax": 310, "daysFactor": 0.7 },
+      { "id": "repair", "label": "Repair and flashings", "rateMin": 90, "rateMax": 150, "daysFactor": 0.35 }
+    ],
+    "materialLabel": "Roofing material",
+    "materials": [
+      { "id": "metal", "label": "Metal tile sheets", "factor": 1 },
+      { "id": "concrete", "label": "Concrete tiles", "factor": 1.1 },
+      { "id": "clay", "label": "Clay tiles", "factor": 1.35 },
+      { "id": "seam", "label": "Standing seam", "factor": 1.25 }
+    ],
+    "resultLabel": "Estimated price",
+    "priceFormat": "PLN {value}",
+    "rangeFormat": "{min} to {max}",
+    "daysLabel": "Time on site",
+    "daysFormat": "{min} to {max} working days",
+    "areaPerDay": { "min": 18, "max": 28 },
+    "note": "A guide price for a typical gable roof, including labour and materials. We confirm the final amount in writing after a free inspection.",
+    "cta": {
+      "label": "Book a free inspection",
+      "href": "/contact/"
+    }
+  },
+  "services": {
+    "title": "What we do on and around the roof",
+    "lead": "Six services, from a full roof replacement to a repair after a storm. Every job starts with an inspection.",
+    "items": [
+      {
+        "name": "Clay and concrete tiles",
+        "benefit": "A durable roof for decades, with the manufacturer's warranty and our labour guarantee.",
+        "priceFrom": "from PLN 180/m²",
+        "image": {
+          "src": "/images/demo/service-tile.webp",
+          "alt": "Clay roof tiles on a new roof"
+        },
+        "href": "/services/roof-replacement/"
+      },
+      {
+        "name": "Metal tile sheets and standing seam",
+        "benefit": "A light roof, a quick installation and less load on the structure.",
+        "priceFrom": "from PLN 150/m²",
+        "image": {
+          "src": "/images/demo/service-metal.webp",
+          "alt": "Metal tile sheets on a family house"
+        },
+        "href": "/services/roof-replacement/"
+      },
+      {
+        "name": "Felt and flat roofs",
+        "benefit": "Watertight waterproofing for garages, canopies and flat roofs, with proper drainage.",
+        "priceFrom": "from PLN 120/m²",
+        "image": {
+          "src": "/images/demo/service-flat.webp",
+          "alt": "Flat roof covered with felt"
+        },
+        "href": "/services/roof-replacement/"
+      },
+      {
+        "name": "Gutters and metal flashings",
+        "benefit": "Water taken away from walls and foundations, with no leaks at the chimney.",
+        "priceFrom": "from PLN 95/running m",
+        "image": {
+          "src": "/images/demo/service-gutters.webp",
+          "alt": "Gutter being fitted to a house facade"
+        },
+        "href": "/services/gutters-and-roof-windows/"
+      },
+      {
+        "name": "Roof windows",
+        "benefit": "Installation with a flashing kit that keeps water out at the edge of the roof.",
+        "priceFrom": "from PLN 1,400 each",
+        "image": {
+          "src": "/images/demo/service-windows.webp",
+          "alt": "Roof window in an attic"
+        },
+        "href": "/services/gutters-and-roof-windows/"
+      },
+      {
+        "name": "Repairs and inspections",
+        "benefit": "We find the cause of a leak and fix it for good, instead of just sealing the symptom.",
+        "priceFrom": "from PLN 450",
+        "image": {
+          "src": "/images/demo/service-repairs.webp",
+          "alt": "Roofer checking damaged roofing"
+        },
+        "href": "/services/roof-repairs/"
+      }
+    ]
+  },
+  "projects": {
+    "title": "Recent work across the Podkarpackie region",
+    "lead": "Selected jobs from the last two years. Each one has its scope, duration and material, as in our quote.",
+    "items": [
+      {
+        "town": "Tyczyn",
+        "title": "A new house with an anthracite tile roof on a hipped roof.",
+        "scope": "Full hipped roof on a new house, flashings at the chimney and one roof window.",
+        "material": "Anthracite roof tiles",
+        "area": "210 m²",
+        "duration": "6 days",
+        "year": "2025",
+        "image": {
+          "src": "/images/demo/project-tyczyn.webp",
+          "alt": "New house with an anthracite hipped tile roof in Tyczyn"
+        }
+      },
+      {
+        "town": "Łańcut",
+        "title": "A new low roof in graphite metal tiles on a house from the 1980s.",
+        "scope": "New battens and graphite metal roof tiles, with flashings along the eaves and gables.",
+        "material": "Graphite metal roof tiles",
+        "area": "165 m²",
+        "duration": "4 days",
+        "year": "2025",
+        "image": {
+          "src": "/images/demo/project-lancut.webp",
+          "alt": "Boxy 1980s house with a new low graphite metal tile roof in Łańcut"
+        }
+      },
+      {
+        "town": "Krosno",
+        "title": "New brick-red clay tile roof with two roof windows.",
+        "scope": "Full roof in brick-red clay tiles, with flashings and two roof windows fitted.",
+        "material": "Brick-red clay tiles, roof windows",
+        "area": "160 m²",
+        "duration": "6 days",
+        "year": "2026",
+        "image": {
+          "src": "/images/demo/project-krosno.webp",
+          "alt": "House with a brick-red clay tile roof and two roof windows in Krosno"
+        }
+      },
+      {
+        "town": "Dębica",
+        "title": "Graphite standing seam metal on a modern single-storey house.",
+        "scope": "Graphite standing seam metal laid across the whole roof, with new flashings at the walls and ridge.",
+        "material": "Graphite standing seam metal",
+        "area": "190 m²",
+        "duration": "5 days",
+        "year": "2026",
+        "image": {
+          "src": "/images/demo/project-debica.webp",
+          "alt": "Modern single-storey house with a graphite standing seam metal roof in Dębica"
+        }
+      }
+    ],
+    "mapLabel": "Projects in Podkarpacie",
+    "hqLabel": "Our base in Rzeszów",
+    "rangeLabel": "Within 60 km",
+    "labels": {
+      "material": "Material",
+      "area": "Roof area",
+      "duration": "Time on site"
+    },
+    "cta": {
+      "label": "See all projects",
+      "href": "/work/"
+    }
+  },
+  "warranty": {
+    "title": "A warranty you can hold in writing",
+    "lead": "You should not have to take our word for it. Everything we promise goes into the contract and the quote.",
+    "points": [
+      {
+        "title": "15-year labour warranty",
+        "text": "A written warranty on the work we do, with no small print. You get the manufacturer's warranty for the material separately."
+      },
+      {
+        "title": "Written quote, no hidden costs",
+        "text": "Before you sign, you get the scope, the material and the price. Any change to the scope is confirmed in writing before we do it."
+      },
+      {
+        "title": "Materials with manufacturer warranties",
+        "text": "We work with established brands, with a warranty card and purchase documents for every job."
+      },
+      {
+        "title": "Clean site and old roofing removed",
+        "text": "We leave the property clean. Old roofing goes to a licensed disposal site, and you get the receipt."
+      }
+    ],
+    "materials": {
+      "title": "Materials we work with",
+      "brands": [
+        "clay and concrete tiles",
+        "metal tile sheets",
+        "standing seam",
+        "torch-on felt",
+        "roofing membranes",
+        "steel and aluminium gutters"
+      ]
+    },
+    "years": "15",
+    "yearsLabel": "years of written warranty on labour"
+  },
+  "process": {
+    "title": "From the inspection to the handover",
+    "lead": "Five steps, one point of contact, and a price you know before the work starts.",
+    "steps": [
+      {
+        "title": "Inspection and measurement",
+        "text": "We visit the site, check the roof from outside and from the attic, and measure the roof plane.",
+        "time": "within 2 working days"
+      },
+      {
+        "title": "Written quote",
+        "text": "You get the scope, the material and the price in writing. If something is unclear, we call and explain.",
+        "time": "within 48 h"
+      },
+      {
+        "title": "Schedule and material order",
+        "text": "We fix the dates, order the material and tell you when the crew will arrive.",
+        "time": "usually 1 to 3 weeks"
+      },
+      {
+        "title": "Installation",
+        "text": "The crew works to the agreed schedule. At the end of each day we clean the site and tell you what is left to do.",
+        "time": "usually 2 to 10 days"
+      },
+      {
+        "title": "Handover and warranty",
+        "text": "We check the finished work together and hand over the documents and the warranty in writing.",
+        "time": "on the day the work ends"
+      }
+    ]
+  },
+  "testimonials": {
+    "title": "What our clients say",
+    "score": "4.9",
+    "count": "127",
+    "sourceLabel": "reviews on Google",
+    "photo": { "src": "/images/demo/team.webp", "alt": "Ridge roofing crew in helmets and harnesses by the company van on a site" },
+    "items": [
+      {
+        "name": "Marek K.",
+        "town": "Tyczyn",
+        "date": "September 2025",
+        "rating": 5,
+        "service": "Roof replacement",
+        "text": "We had the roof replaced in six days, and the crew cleaned up after themselves. The price in the contract was exactly what we paid, with no surprises at the end."
+      },
+      {
+        "name": "Anna W.",
+        "town": "Łańcut",
+        "date": "June 2025",
+        "rating": 5,
+        "service": "Metal tile sheets",
+        "text": "I called on Thursday, the inspection was on Monday, and the quote came within 48 hours. The foreman showed me every element before the handover."
+      },
+      {
+        "name": "Jan S.",
+        "town": "Krosno",
+        "date": "March 2026",
+        "rating": 5,
+        "service": "Repairs and inspections",
+        "text": "They found a leak that had bothered us for two winters in under an hour. The repair was solid, and the warranty is in writing."
+      },
+      {
+        "name": "Ewa P.",
+        "town": "Dębica",
+        "date": "April 2026",
+        "rating": 5,
+        "service": "Flat roof",
+        "text": "The garage felt roof was done in two days. I got photos from every stage, and the invoice matched the quote."
+      },
+      {
+        "name": "Piotr B.",
+        "town": "Rzeszów",
+        "date": "October 2025",
+        "rating": 4,
+        "service": "Gutters and flashings",
+        "text": "The gutters were fitted level, with a proper fall. They fixed one small thing a few weeks later, without argument and without extra charges."
+      }
+    ]
+  },
+  "contact": {
+    "title": "Call or write to us",
+    "lead": "We reply within one working day. If the roof is leaking now, call us straight away, it is the fastest route.",
+    "phoneLabel": "Phone",
+    "emailLabel": "Email",
+    "addressLabel": "Address",
+    "hoursLabel": "Opening hours",
+    "hours": [
+      {
+        "days": "Mon. to Fri.",
+        "time": "7:00 AM to 5:00 PM"
+      },
+      {
+        "days": "Sat.",
+        "time": "8:00 AM to 1:00 PM"
+      }
+    ],
+    "area": "Rzeszów and 60 km around: Łańcut, Strzyżów, Ropczyce, Krosno, Dębica, Jasło",
+    "formTitle": "Describe the job"
+  }
+}

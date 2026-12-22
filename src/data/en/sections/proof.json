@@ -1,0 +1,23 @@
+{
+  "title": "A local crew that answers the phone",
+  "description": "We have been based in Rzeszów since 2009. Nine people, one foreman on every site, and a warranty you get in writing.",
+  "image": {
+    "src": "/images/demo/team.webp",
+    "alt": "Crew standing in front of their van",
+    "placeholder": "Photo slot, 4:5. The crew in front of the company van."
+  },
+  "stats": [
+    {
+      "value": "640",
+      "label": "roofs replaced or repaired"
+    },
+    {
+      "value": "15 years",
+      "label": "labour warranty"
+    },
+    {
+      "value": "48 h",
+      "label": "to a written quote"
+    }
+  ]
+}

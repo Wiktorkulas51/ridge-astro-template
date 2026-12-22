@@ -1,0 +1,61 @@
+{
+  "about": "Dekarstwo i blacharstwo w Rzeszowie od 2009 roku. Kładziemy dachy, naprawiamy przecieki i montujemy rynny oraz okna dachowe.",
+  "contactTitle": "Kontakt",
+  "copyrightText": "Wszelkie prawa zastrzeżone.",
+  "attribution": {
+    "label": "Stworzone przez WebScale",
+    "href": "https://webscale.pl/",
+    "prefix": "Stworzone przez",
+    "linkLabel": "WebScale"
+  },
+  "aria": {
+    "quickNav": "Szybkie linki i dokumenty",
+    "legalDocs": "Dokumenty prawne"
+  },
+  "columns": [
+    {
+      "title": "Usługi",
+      "links": [
+        { "label": "Wymiana pokrycia", "href": "/services/roof-replacement/" },
+        { "label": "Naprawy dachu", "href": "/services/roof-repairs/" },
+        { "label": "Rynny i okna dachowe", "href": "/services/gutters-and-roof-windows/" }
+      ]
+    },
+    {
+      "title": "Firma",
+      "links": [
+        { "label": "O nas", "href": "/about/" },
+        { "label": "Realizacje", "href": "/work/" },
+        { "label": "Kontakt", "href": "/contact/" }
+      ]
+    },
+    {
+      "title": "Prawne",
+      "links": [
+        { "label": "Polityka prywatności", "href": "/privacy-policy/" },
+        { "label": "Regulamin", "href": "/terms/" },
+        { "label": "Polityka cookies", "href": "/cookies/" }
+      ]
+    }
+  ],
+  "legal": [
+    { "label": "Polityka prywatności", "href": "/privacy-policy/" },
+    { "label": "Regulamin", "href": "/terms/" },
+    { "label": "Polityka cookies", "href": "/cookies/" }
+  ],
+  "newsletter": {
+    "title": "Pozostańmy w kontakcie",
+    "description": "Krótkie wiadomości od nas kilka razy w roku. Bez spamu.",
+    "placeholder": "Adres e-mail",
+    "consent": "Akceptuję politykę prywatności."
+  },
+  "promo": {
+    "tagline": "Oględziny i pisemna wycena",
+    "title": "Przecieka dach albo planują Państwo nowy?",
+    "description": "Przyjedziemy, sprawdzimy dach i w ciągu 48 godzin wyślemy wycenę na piśmie.",
+    "ctaLabel": "Umów oględziny",
+    "ctaHref": "/contact/",
+    "imageSrc": "/images/demo/hero-roofers.webp",
+    "imageAlt": "Dekarze przy pracy na dachu"
+  }
+}

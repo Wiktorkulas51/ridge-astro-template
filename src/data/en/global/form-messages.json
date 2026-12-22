@@ -1,0 +1,66 @@
+{
+  "submitLabel": "Send message",
+  "submittingLabel": "Sending...",
+  "loadingTitle": "Sending your message",
+  "loadingMessage": "Please wait a moment while the form is submitted.",
+  "successTitle": "Message sent",
+  "errorTitle": "Message could not be sent",
+  "resetLabel": "Send another message",
+  "retryLabel": "Try again",
+  "successMessage": "Thank you. We will reply within one working day.",
+  "errorMessage": "Something went wrong. Please try again later.",
+  "networkError": "A network error occurred. Check your connection and try again.",
+  "privacyNote": "By sending this form, you agree to be contacted and confirm you have read our privacy policy.",
+  "privacyLinkLabel": "privacy policy",
+  "privacyHref": "/privacy-policy/",
+  "heading": "Send a message",
+  "intro": "Describe the roof and the problem, such as a leak or a planned replacement. We reply within one working day.",
+  "endpoint": "",
+  "demoMessage": "Thank you for your message. The form has no recipient connected yet, so nothing was sent.",
+  "validation": {
+    "required": "Fill in this field.",
+    "email": "Enter a valid e-mail address.",
+    "invalid": "Check the value in this field."
+  },
+  "serviceField": {
+    "name": "service",
+    "label": "Service",
+    "placeholder": "Choose a service",
+    "otherOption": "Something else"
+  },
+  "rodoConsent": "By sending this form, you agree to be contacted and confirm you have read our",
+  "defaultFields": [
+    {
+      "name": "name",
+      "label": "Full name",
+      "type": "text",
+      "required": true,
+      "placeholder": "Alex Morgan",
+      "autoComplete": "name"
+    },
+    {
+      "name": "phone",
+      "label": "Phone",
+      "type": "tel",
+      "required": false,
+      "placeholder": "+48 17 000 00 00",
+      "autoComplete": "tel"
+    },
+    {
+      "name": "email",
+      "label": "Email",
+      "type": "email",
+      "required": true,
+      "placeholder": "jan.kowalski@gmail.com",
+      "autoComplete": "email"
+    },
+    {
+      "name": "message",
+      "label": "Message",
+      "type": "textarea",
+      "required": true,
+      "placeholder": "Describe the roof: its size, the material and what is happening.",
+      "rows": 5
+    }
+  ]
+}

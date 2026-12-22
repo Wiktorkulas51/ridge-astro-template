@@ -1,0 +1,181 @@
+---
+// Pierwsze pytanie klienta dekarza to cena, więc po przekroju dachu stoi orientacyjna wycena:
+// suwak powierzchni, zakres prac i pokrycie, a wynik zawsze jako widełki z czasem prac.
+// Stawki są w danych, a pierwszy wynik liczymy już przy buildzie, więc sekcja działa bez JS.
+import { getContent } from '@data';
+import { getLocale } from '@/i18n/config';
+import RidgeIcon from './RidgeIcon.astro';
+import { keepShortWords } from '@utils/typography';
+
+const locale = getLocale(Astro);
+const { home } = getContent(locale);
+const estimator = home.estimator;
+
+const numberLocale = locale === 'pl' ? 'pl-PL' : 'en-GB';
+const roundTo = 500;
+const formatPrice = (value: number) =>
+  estimator!.priceFormat.replace('{value}', new Intl.NumberFormat(numberLocale).format(Math.round(value / roundTo) * roundTo));
+
+const initial = estimator
+  ? (() => {
+      const area = estimator.area.initial;
+      const scope = estimator.scopes[0];
+      const material = estimator.materials[0];
+      return {
+        price: estimator.rangeFormat
+          .replace('{min}', formatPrice(area * scope.rateMin * material.factor))
+          .replace('{max}', formatPrice(area * scope.rateMax * material.factor)),
+        days: estimator.daysFormat
+          .replace('{min}', String(Math.ceil((area / estimator.areaPerDay.max) * (scope.daysFactor ?? 1))))
+          .replace('{max}', String(Math.ceil((area / estimator.areaPerDay.min) * (scope.daysFactor ?? 1)))),
+      };
+    })()
+  : null;
+---
+
+{estimator && initial && (
+  <section
+    class="rg-estimate"
+    id="estimate"
+    aria-labelledby="rg-estimate-title"
+    data-rg-estimate
+    data-locale={numberLocale}
+    data-config={JSON.stringify({
+      scopes: estimator.scopes,
+      materials: estimator.materials,
+      priceFormat: estimator.priceFormat,
+      rangeFormat: estimator.rangeFormat,
+      daysFormat: estimator.daysFormat,
+      areaPerDay: estimator.areaPerDay,
+      roundTo,
+    })}
+  >
+    <div class="rg-wrap rg-estimate__grid">
+      <div class="rg-estimate__form">
+        <div class="rg-estimate__head">
+          <h2 class="rg-h2" id="rg-estimate-title">{keepShortWords(estimator.title)}</h2>
+          <span class="rg-flashing" aria-hidden="true"></span>
+          <p class="rg-lead">{keepShortWords(estimator.lead)}</p>
+        </div>
+
+        <div class="rg-estimate__field">
+          <div class="rg-estimate__label-row">
+            <label for="rg-estimate-area">{estimator.area.label}</label>
+            <output class="rg-estimate__area rg-num" for="rg-estimate-area">
+              <span data-estimate-area-output>{estimator.area.initial}</span>
+              <span class="rg-estimate__unit">{estimator.area.unit}</span>
+            </output>
+          </div>
+          <input
+            class="rg-estimate__range"
+            type="range"
+            id="rg-estimate-area"
+            min={estimator.area.min}
+            max={estimator.area.max}
+            step={estimator.area.step}
+            value={estimator.area.initial}
+            aria-valuetext={`${estimator.area.initial} ${estimator.area.unit}`}
+            data-unit={estimator.area.unit}
+            data-estimate-area
+          />
+          <div class="rg-estimate__scale rg-num" aria-hidden="true">
+            <span>{estimator.area.min} {estimator.area.unit}</span>
+            <span>{estimator.area.max} {estimator.area.unit}</span>
+          </div>
+        </div>
+
+        <fieldset class="rg-estimate__field">
+          <legend>{estimator.scopeLabel}</legend>
+          <div class="rg-estimate__options">
+            {estimator.scopes.map((scope, index) => (
+              <label class="rg-estimate__option">
+                <input type="radio" name="rg-estimate-scope" value={scope.id} checked={index === 0} />
+                <span>{scope.label}</span>
+              </label>
+            ))}
+          </div>
+        </fieldset>
+
+        <fieldset class="rg-estimate__field">
+          <legend>{estimator.materialLabel}</legend>
+          <div class="rg-estimate__options">
+            {estimator.materials.map((material, index) => (
+              <label class="rg-estimate__option">
+                <input type="radio" name="rg-estimate-material" value={material.id} checked={index === 0} />
+                <span>{material.label}</span>
+              </label>
+            ))}
+          </div>
+        </fieldset>
+      </div>
+
+      <div class="rg-estimate__result rg-on-slate" aria-live="polite">
+        <p class="rg-estimate__result-label">{estimator.resultLabel}</p>
+        <p class="rg-estimate__price rg-num" data-estimate-price>{initial.price}</p>
+        <dl class="rg-facts">
+          <div><dt>{estimator.daysLabel}</dt><dd class="rg-num" data-estimate-days>{initial.days}</dd></div>
+        </dl>
+        <p class="rg-estimate__note">{keepShortWords(estimator.note)}</p>
+        <a class="rg-btn" href={estimator.cta.href}>
+          {estimator.cta.label}
+          <span class="rg-btn__icon"><RidgeIcon name="arrow" size={18} /></span>
+        </a>
+      </div>
+    </div>
+  </section>
+)}
+
+<script>
+  type Config = {
+    scopes: { id: string; rateMin: number; rateMax: number; daysFactor?: number }[];
+    materials: { id: string; factor: number }[];
+    priceFormat: string;
+    rangeFormat: string;
+    daysFormat: string;
+    areaPerDay: { min: number; max: number };
+    roundTo: number;
+  };
+
+  // Liczymy na każdą zmianę pola, bez animacji liczb: wynik ma być od razu czytelny.
+  function update(root: HTMLElement) {
+    const config = JSON.parse(root.dataset.config ?? '{}') as Config;
+    const range = root.querySelector<HTMLInputElement>('[data-estimate-area]');
+    if (!range) return;
+    const area = Number(range.value);
+    const scopeId = root.querySelector<HTMLInputElement>('input[name="rg-estimate-scope"]:checked')?.value;
+    const materialId = root.querySelector<HTMLInputElement>('input[name="rg-estimate-material"]:checked')?.value;
+    const scope = config.scopes.find((item) => item.id === scopeId) ?? config.scopes[0];
+    const material = config.materials.find((item) => item.id === materialId) ?? config.materials[0];
+    const number = new Intl.NumberFormat(root.dataset.locale);
+    const price = (value: number) => config.priceFormat.replace('{value}', number.format(Math.round(value / config.roundTo) * config.roundTo));
+
+    range.style.setProperty('--rg-fill', `${((area - Number(range.min)) / (Number(range.max) - Number(range.min))) * 100}%`);
+    root.querySelector('[data-estimate-area-output]')!.textContent = String(area);
+    // Screen readers announce the area with its unit, not a bare number.
+    range.setAttribute('aria-valuetext', `${area} ${range.dataset.unit}`);
+    root.querySelector('[data-estimate-price]')!.textContent = config.rangeFormat
+      .replace('{min}', price(area * scope.rateMin * material.factor))
+      .replace('{max}', price(area * scope.rateMax * material.factor));
+    const daysFactor = scope.daysFactor ?? 1;
+    root.querySelector('[data-estimate-days]')!.textContent = config.daysFormat
+      .replace('{min}', String(Math.ceil((area / config.areaPerDay.max) * daysFactor)))
+      .replace('{max}', String(Math.ceil((area / config.areaPerDay.min) * daysFactor)));
+  }
+
+  document.addEventListener('input', (event) => {
+    const root = (event.target as HTMLElement).closest<HTMLElement>('[data-rg-estimate]');
+    if (root) update(root);
+  });
+
+  // Native focus scrolling stops at the viewport edge, so with Lenis a tabbed slider sat at the very bottom
+  // with the result out of view. Centring only keyboard focus keeps mouse clicks from moving the page.
+  document.addEventListener('focusin', (event) => {
+    const target = event.target as HTMLElement;
+    if (!target.closest('[data-rg-estimate]') || !target.matches(':focus-visible')) return;
+    target.scrollIntoView({ block: 'center', behavior: 'instant' });
+  });
+
+  const init = () => document.querySelectorAll<HTMLElement>('[data-rg-estimate]').forEach(update);
+  init();
+  document.addEventListener('astro:after-swap', init);
+</script>

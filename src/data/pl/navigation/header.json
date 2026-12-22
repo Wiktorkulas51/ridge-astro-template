@@ -1,0 +1,95 @@
+{
+  "items": [
+    {
+      "label": "O nas",
+      "href": "/about/"
+    },
+    {
+      "label": "Usługi",
+      "href": "/services/",
+      "children": [
+        {
+          "label": "Dachówka ceramiczna i betonowa",
+          "href": "/services/roof-replacement/",
+          "description": "Trwałe pokrycie z gwarancją producenta i naszą gwarancją na robociznę.",
+          "image": {
+            "src": "/images/demo/service-tile.webp",
+            "alt": "Dachówka ceramiczna na nowym dachu"
+          }
+        },
+        {
+          "label": "Blachodachówka i blacha na rąbek",
+          "href": "/services/roof-replacement/",
+          "description": "Lekki dach, szybki montaż i mniejsze obciążenie konstrukcji.",
+          "image": {
+            "src": "/images/demo/service-metal.webp",
+            "alt": "Blachodachówka na domu jednorodzinnym"
+          }
+        },
+        {
+          "label": "Papa i dachy płaskie",
+          "href": "/services/roof-replacement/",
+          "description": "Szczelna hydroizolacja garaży, wiat i dachów płaskich.",
+          "image": {
+            "src": "/images/demo/service-flat.webp",
+            "alt": "Dach płaski pokryty papą"
+          }
+        },
+        {
+          "label": "Rynny i obróbki blacharskie",
+          "href": "/services/gutters-and-roof-windows/",
+          "description": "Woda odprowadzona z dala od ścian i fundamentów, bez przecieków przy kominie.",
+          "image": {
+            "src": "/images/demo/service-gutters.webp",
+            "alt": "Montaż rynny na elewacji domu"
+          }
+        },
+        {
+          "label": "Okna dachowe",
+          "href": "/services/gutters-and-roof-windows/",
+          "description": "Montaż z kołnierzem i obróbką, która nie przepuszcza wody przy połaci.",
+          "image": {
+            "src": "/images/demo/service-windows.webp",
+            "alt": "Okno dachowe w poddaszu"
+          }
+        },
+        {
+          "label": "Naprawy i przeglądy",
+          "href": "/services/roof-repairs/",
+          "description": "Znajdujemy przyczynę przecieku i naprawiamy ją na stałe.",
+          "image": {
+            "src": "/images/demo/service-repairs.webp",
+            "alt": "Dekarz sprawdza uszkodzone pokrycie"
+          }
+        }
+      ]
+    },
+    {
+      "label": "Realizacje",
+      "href": "/work/"
+    },
+    {
+      "label": "Kontakt",
+      "href": "/contact/"
+    }
+  ],
+  "cta": {
+    "label": "Bezpłatna wycena",
+    "href": "/contact/",
+    "hoverLabel": "Umów oględziny"
+  },
+  "aria": {
+    "menuOpen": "Otwórz menu nawigacji",
+    "menuClose": "Zamknij menu nawigacji",
+    "menuExpand": "Rozwiń podmenu",
+    "navMain": "Główna nawigacja",
+    "drawer": "Menu nawigacji",
+    "language": "Język",
+    "skip": "Przejdź do treści"
+  },
+  "megaAside": {
+    "title": "Cieknie dach?",
+    "text": "Proszę zadzwonić. W nagłym przypadku zabezpieczymy dach w ciągu 48 godzin.",
+    "allLabel": "Wszystkie usługi"
+  }
+}

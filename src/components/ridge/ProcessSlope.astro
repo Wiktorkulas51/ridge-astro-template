@@ -1,0 +1,45 @@
+---
+// Kroki pracy stoją na linii wznoszącej się jak połać dachu, ostatni krok (odbiór i gwarancja)
+// stoi na kalenicy. Zamiast numerów każdy krok ma czas, bo odbiorca pyta „kiedy”.
+import { getContent } from '@data';
+import { getLocale } from '@/i18n/config';
+import RidgeIcon from './RidgeIcon.astro';
+import { keepShortWords } from '@utils/typography';
+
+const locale = getLocale(Astro);
+const { home } = getContent(locale);
+const process = home.process;
+const last = process.steps.length - 1;
+---
+
+<section class="rg-process" id="process">
+  <div class="rg-wrap">
+    <div class="rg-process__head">
+      <h2 class="rg-h2">{keepShortWords(process.title)}</h2>
+      <span class="rg-flashing" aria-hidden="true"></span>
+      <p class="rg-lead">{keepShortWords(process.lead)}</p>
+    </div>
+    <div class="rg-process__slope" style={`--steps: ${process.steps.length}`}>
+      <svg class="rg-process__line" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
+        <line x1="0" y1="100" x2="100" y2="0" vector-effect="non-scaling-stroke" />
+      </svg>
+      <ol class="rg-process__steps">
+        {process.steps.map((step, index) => (
+          <li class:list={['rg-step', { 'rg-step--ridge': index === last }]} style={`--n: ${last - index}`}>
+            <span class="rg-step__mark" aria-hidden="true">
+              {index === last ? <RidgeIcon name="ridge" size={18} /> : null}
+            </span>
+            <div class="rg-step__card">
+              <p class="rg-step__time">
+                <RidgeIcon name="clock" size={15} />
+                {step.time}
+              </p>
+              <h3 class="rg-h3">{step.title}</h3>
+              <p class="rg-step__text">{keepShortWords(step.text)}</p>
+            </div>
+          </li>
+        ))}
+      </ol>
+    </div>
+  </div>
+</section>

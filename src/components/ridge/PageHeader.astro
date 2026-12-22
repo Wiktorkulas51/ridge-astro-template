@@ -1,0 +1,62 @@
+---
+// Nagłówek podstrony powtarza hero w mniejszej skali: tytuł na łupku, zdjęcie przycięte tym samym
+// skosem z miedzianym pasem i dolna krawędź wznosząca się w prawo. Bez zdjęcia (strony prawne)
+// zostaje sam łupek ze skosem.
+import { getContent } from '@data';
+import { getLocale } from '@/i18n/config';
+import { routePath } from '@/i18n/routes';
+import { keepShortWords } from '@utils/typography';
+
+interface Crumb {
+  label: string;
+  href?: string;
+}
+
+interface Props {
+  title: string;
+  lead?: string;
+  image?: { src: string; alt: string };
+  facts?: { label: string; value: string }[];
+  crumbs?: Crumb[];
+}
+
+const { title, lead, image, facts, crumbs = [] } = Astro.props;
+const locale = getLocale(Astro);
+const { breadcrumbs } = getContent(locale);
+const trail: Crumb[] = [{ label: breadcrumbs.homeLabel, href: routePath('home', locale) }, ...crumbs];
+---
+
+<section class:list={['rg-page-head rg-on-slate', { 'rg-page-head--image': image }]}>
+  {image && (
+    <>
+      <div class="rg-page-head__media">
+        <img src={image.src} alt={image.alt} width="1536" height="1024" fetchpriority="high" decoding="async" />
+      </div>
+      <span class="rg-page-head__flashing" aria-hidden="true"></span>
+    </>
+  )}
+  <div class="rg-wrap rg-page-head__inner">
+    <nav class="rg-crumbs" aria-label={breadcrumbs.ariaLabel}>
+      <ol>
+        {trail.map((crumb, index) => (
+          <li>
+            {crumb.href && index < trail.length - 1 ? <a href={crumb.href}>{crumb.label}</a> : <span aria-current="page">{crumb.label}</span>}
+          </li>
+        ))}
+      </ol>
+    </nav>
+    <h1 class="rg-h1 rg-page-head__title">{keepShortWords(title)}</h1>
+    {lead && <p class="rg-lead rg-page-head__lead">{keepShortWords(lead)}</p>}
+    {facts && facts.length > 0 && (
+      <dl class="rg-page-head__facts">
+        {facts.map((fact) => (
+          <div>
+            <dt>{fact.label}</dt>
+            <dd>{fact.value}</dd>
+          </div>
+        ))}
+      </dl>
+    )}
+    <slot />
+  </div>
+</section>

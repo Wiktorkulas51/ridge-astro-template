@@ -1,0 +1,34 @@
+{
+  "seo": {
+    "title": "Kontakt",
+    "description": "Wystarczy krótka wiadomość albo telefon. Oględziny i pisemna wycena w ciągu 48 godzin."
+  },
+  "label": "Kontakt",
+  "heroImage": {
+    "alt": "Ekipa Ridge Dachy przy firmowym busie"
+  },
+  "contactCard": {
+    "title": "Rozmowa z nami",
+    "phone": "Telefon",
+    "email": "E-mail",
+    "hours": "Godziny pracy",
+    "address": "Adres"
+  },
+  "tagline": "Kontakt",
+  "title": "Prosimy opisać dach, a wycenimy go na piśmie.",
+  "lead": "Wystarczy krótka wiadomość o tym, co dzieje się z dachem, albo telefon. Odpowiadamy w ciągu jednego dnia roboczego.",
+  "sections": [
+    {
+      "heading": "Co warto podać",
+      "body": "Adres lub miejscowość, rodzaj dachu i materiał, jeśli Państwo go znają, oraz zdjęcia, jeśli Państwo je mają. To wystarczy, żebyśmy zaplanowali oględziny."
+    },
+    {
+      "heading": "Co dalej",
+      "body": "Oddzwaniamy w ciągu jednego dnia roboczego i umawiamy oględziny. Wycena pisemna przychodzi w ciągu 48 godzin od wizyty."
+    }
+  ],
+  "inspection": {
+    "title": "Oględziny",
+    "text": "Przyjeżdżamy na miejsce w Rzeszowie i w promieniu 60 km. Sprawdzamy dach i przedstawiamy zakres prac na piśmie."
+  }
+}

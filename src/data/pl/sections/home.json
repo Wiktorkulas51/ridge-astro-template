@@ -1,0 +1,413 @@
+{
+  "hero": {
+    "title": "Dach, który przetrwa następne 50 zim",
+    "lead": "Kładziemy i naprawiamy dachy w Rzeszowie i na Podkarpaciu. Każde zlecenie zaczynamy od pisemnej wyceny, a robociznę gwarantujemy na 15 lat.",
+    "primaryCta": {
+      "label": "Bezpłatna wycena",
+      "href": "/contact/"
+    },
+    "secondaryCta": {
+      "label": "Cieknie dach? Zadzwoń",
+      "href": "tel:+48178534216"
+    },
+    "estimateLink": {
+      "label": "Sprawdź cenę swojego dachu",
+      "href": "#estimate"
+    },
+    "image": {
+      "src": "/images/demo/hero-roofers.webp",
+      "alt": "Dekarze układają dachówkę na domu jednorodzinnym"
+    },
+    "tags": [
+      {
+        "label": "Gwarancja 15 lat"
+      },
+      {
+        "label": "Wycena w 48 h"
+      },
+      {
+        "label": "Ekipa z Rzeszowa"
+      }
+    ],
+    "rating": {
+      "score": "4,9",
+      "count": "127",
+      "label": "opinii w Google",
+      "initials": [
+        "MK",
+        "AW",
+        "JS"
+      ]
+    }
+  },
+  "layers": {
+    "title": "Z czego składa się dobry dach",
+    "lead": "Przekrój dachu od dołu do góry. Każda warstwa ma inną rolę, a przecieki najczęściej zaczynają się tam, gdzie nikt nie zagląda.",
+    "items": [
+      {
+        "id": "rafters",
+        "name": "Więźba",
+        "what": "Sprawdzamy konstrukcję i wymieniamy zgniłe lub osłabione elementy. Nowe krokwie zabezpieczamy przed wilgocią i szkodnikami.",
+        "material": "Suche drewno konstrukcyjne C24, impregnowane ciśnieniowo",
+        "priceFrom": "od 120 zł/m²",
+        "time": "2 do 4 dni",
+        "note": "Wymieniamy elementy tylko po oględzinach, bez zgadywania."
+      },
+      {
+        "id": "membrane",
+        "name": "Membrana",
+        "what": "Folia wstępnego krycia chroni konstrukcję przed wiatrem i wilgocią z zewnątrz, a jednocześnie odprowadza parę wodną z wnętrza.",
+        "material": "Membrana dachowa paroprzepuszczalna",
+        "priceFrom": "od 25 zł/m²",
+        "time": "1 dzień",
+        "note": "Kładziemy ją bez fałd, z zakładem 10 cm."
+      },
+      {
+        "id": "battens",
+        "name": "Łaty i kontrłaty",
+        "what": "Tworzą szczelinę wentylacyjną pod pokryciem i nośny ruszt dla dachówki lub blachy.",
+        "material": "Łaty sosnowe, rozstaw dopasowany do pokrycia",
+        "priceFrom": "od 18 zł/m²",
+        "time": "1 dzień",
+        "note": "Wentylacja podsufitowa zapobiega skraplaniu się wilgoci."
+      },
+      {
+        "id": "roofing",
+        "name": "Pokrycie",
+        "what": "Dachówka, blachodachówka albo blacha na rąbek. Dobieramy materiał do kąta nachylenia i do wiatru w Państwa okolicy.",
+        "material": "Dachówka ceramiczna lub betonowa, blachodachówka, blacha na rąbek",
+        "priceFrom": "od 180 zł/m²",
+        "time": "3 do 6 dni",
+        "note": "Materiał ma gwarancję producenta, a robociznę gwarantujemy my."
+      },
+      {
+        "id": "flashings",
+        "name": "Obróbki blacharskie",
+        "what": "Kominy, kalenice i przejścia przez dach to najczęstsze źródło przecieków. Wykonujemy je z blachy powlekanej lub tytanowo-cynkowej.",
+        "material": "Blacha powlekana lub tytanowo-cynkowa",
+        "priceFrom": "od 85 zł/mb",
+        "time": "w ramach montażu",
+        "note": "Uszczelnienie kominów jest w cenie pokrycia."
+      },
+      {
+        "id": "gutters",
+        "name": "Rynny i rury spustowe",
+        "what": "Odprowadzają wodę z dachu z dala od fundamentów. Dobieramy przekrój do powierzchni połaci.",
+        "material": "Rynny stalowe lub aluminiowe, system 125 lub 150 mm",
+        "priceFrom": "od 95 zł/mb",
+        "time": "1 do 2 dni",
+        "note": "Spadek 0,5% zapobiega stojącej wodzie w rynnie zimą."
+      }
+    ],
+    "footnote": "Ceny orientacyjne, brutto z materiałem i robocizną. Wycenę pisemną przygotowujemy po oględzinach.",
+    "labels": {
+      "material": "Materiał",
+      "price": "Cena od",
+      "time": "Czas"
+    },
+    "cta": {
+      "label": "Zapytaj o wycenę",
+      "href": "/contact/"
+    }
+  },
+  "estimator": {
+    "title": "Ile będzie kosztował Państwa dach?",
+    "lead": "Wystarczy ustawić suwakiem powierzchnię dachu i wybrać zakres prac. Widełki ceny widać od razu, jeszcze przed telefonem do nas.",
+    "area": { "label": "Powierzchnia dachu", "unit": "m²", "min": 60, "max": 400, "step": 10, "initial": 160 },
+    "scopeLabel": "Zakres prac",
+    "scopes": [
+      { "id": "full", "label": "Nowy dach, wszystkie warstwy", "rateMin": 330, "rateMax": 430 },
+      { "id": "roofing", "label": "Tylko nowe pokrycie", "rateMin": 230, "rateMax": 310, "daysFactor": 0.7 },
+      { "id": "repair", "label": "Naprawa i obróbki", "rateMin": 90, "rateMax": 150, "daysFactor": 0.35 }
+    ],
+    "materialLabel": "Pokrycie",
+    "materials": [
+      { "id": "metal", "label": "Blachodachówka", "factor": 1 },
+      { "id": "concrete", "label": "Dachówka betonowa", "factor": 1.1 },
+      { "id": "clay", "label": "Dachówka ceramiczna", "factor": 1.35 },
+      { "id": "seam", "label": "Blacha na rąbek", "factor": 1.25 }
+    ],
+    "resultLabel": "Orientacyjna cena",
+    "priceFormat": "{value} zł",
+    "rangeFormat": "od {min} do {max}",
+    "daysLabel": "Czas na budowie",
+    "daysFormat": "od {min} do {max} dni roboczych",
+    "areaPerDay": { "min": 18, "max": 28 },
+    "note": "Orientacyjna cena dla typowego dachu dwuspadowego, z robocizną i materiałem. Ostateczną kwotę potwierdzamy na piśmie po bezpłatnych oględzinach.",
+    "cta": {
+      "label": "Umów bezpłatne oględziny",
+      "href": "/contact/"
+    }
+  },
+  "services": {
+    "title": "Co robimy na dachu i wokół niego",
+    "lead": "Sześć usług, od wymiany całego pokrycia po naprawę po burzy. Każdą zaczynamy od oględzin.",
+    "items": [
+      {
+        "name": "Dachówka ceramiczna i betonowa",
+        "benefit": "Trwałe pokrycie na dziesiątki lat, z gwarancją producenta i naszą gwarancją na robociznę.",
+        "priceFrom": "od 180 zł/m²",
+        "image": {
+          "src": "/images/demo/service-tile.webp",
+          "alt": "Dachówka ceramiczna na nowym dachu"
+        },
+        "href": "/services/roof-replacement/"
+      },
+      {
+        "name": "Blachodachówka i blacha na rąbek",
+        "benefit": "Lekki dach, szybki montaż i mniejsze obciążenie konstrukcji.",
+        "priceFrom": "od 150 zł/m²",
+        "image": {
+          "src": "/images/demo/service-metal.webp",
+          "alt": "Blachodachówka na domu jednorodzinnym"
+        },
+        "href": "/services/roof-replacement/"
+      },
+      {
+        "name": "Papa i dachy płaskie",
+        "benefit": "Szczelna hydroizolacja garaży, wiat i dachów płaskich, z dobrym odwodnieniem.",
+        "priceFrom": "od 120 zł/m²",
+        "image": {
+          "src": "/images/demo/service-flat.webp",
+          "alt": "Dach płaski pokryty papą"
+        },
+        "href": "/services/roof-replacement/"
+      },
+      {
+        "name": "Rynny i obróbki blacharskie",
+        "benefit": "Woda odprowadzona z dala od ścian i fundamentów, bez przecieków przy kominie.",
+        "priceFrom": "od 95 zł/mb",
+        "image": {
+          "src": "/images/demo/service-gutters.webp",
+          "alt": "Montaż rynny na elewacji domu"
+        },
+        "href": "/services/gutters-and-roof-windows/"
+      },
+      {
+        "name": "Okna dachowe",
+        "benefit": "Montaż z kołnierzem i obróbką, która nie przepuszcza wody przy połaci.",
+        "priceFrom": "od 1 400 zł za sztukę",
+        "image": {
+          "src": "/images/demo/service-windows.webp",
+          "alt": "Okno dachowe w poddaszu"
+        },
+        "href": "/services/gutters-and-roof-windows/"
+      },
+      {
+        "name": "Naprawy i przeglądy",
+        "benefit": "Znajdujemy przyczynę przecieku i naprawiamy ją na stałe, a nie tylko zalepiamy objaw.",
+        "priceFrom": "od 450 zł",
+        "image": {
+          "src": "/images/demo/service-repairs.webp",
+          "alt": "Dekarz sprawdza uszkodzone pokrycie"
+        },
+        "href": "/services/roof-repairs/"
+      }
+    ]
+  },
+  "projects": {
+    "title": "Realizacje na Podkarpaciu",
+    "lead": "Wybrane zlecenia z ostatnich dwóch lat. Każda realizacja ma zakres, czas i materiał, tak jak podajemy je w wycenie.",
+    "items": [
+      {
+        "town": "Tyczyn",
+        "title": "Nowy dom z antracytową dachówką na czterospadowym dachu.",
+        "scope": "Pokrycie czterospadowego dachu nowego domu, obróbki przy kominie i okno dachowe.",
+        "material": "Dachówka antracytowa",
+        "area": "210 m²",
+        "duration": "6 dni",
+        "year": "2025",
+        "image": {
+          "src": "/images/demo/project-tyczyn.webp",
+          "alt": "Nowy dom z antracytową dachówką czterospadową w Tyczynie"
+        }
+      },
+      {
+        "town": "Łańcut",
+        "title": "Nowy niski dach z grafitowej blachodachówki na domu z lat 80.",
+        "scope": "Nowe łaty i pokrycie z grafitowej blachodachówki, z obróbkami przy okapie i szczytach.",
+        "material": "Grafitowa blachodachówka",
+        "area": "165 m²",
+        "duration": "4 dni",
+        "year": "2025",
+        "image": {
+          "src": "/images/demo/project-lancut.webp",
+          "alt": "Dom z lat 80. z nowym niskim dachem z grafitowej blachodachówki w Łańcucie"
+        }
+      },
+      {
+        "town": "Krosno",
+        "title": "Nowe pokrycie z ceglastej dachówki i dwa okna dachowe.",
+        "scope": "Pokrycie z ceramicznej dachówki w kolorze ceglastym, obróbki i dwa okna dachowe.",
+        "material": "Dachówka ceramiczna ceglasta, okna dachowe",
+        "area": "160 m²",
+        "duration": "6 dni",
+        "year": "2026",
+        "image": {
+          "src": "/images/demo/project-krosno.webp",
+          "alt": "Dom z ceglastą dachówką i dwoma oknami dachowymi w Krośnie"
+        }
+      },
+      {
+        "town": "Dębica",
+        "title": "Grafitowa blacha na rąbek na nowoczesnym domu parterowym.",
+        "scope": "Montaż grafitowej blachy na rąbek na całej połaci, nowe obróbki przy ścianach i kalenicy.",
+        "material": "Blacha na rąbek, grafit",
+        "area": "190 m²",
+        "duration": "5 dni",
+        "year": "2026",
+        "image": {
+          "src": "/images/demo/project-debica.webp",
+          "alt": "Nowoczesny dom parterowy z grafitową blachą na rąbek w Dębicy"
+        }
+      }
+    ],
+    "mapLabel": "Realizacje na Podkarpaciu",
+    "hqLabel": "Nasza baza w Rzeszowie",
+    "rangeLabel": "Do 60 km",
+    "labels": {
+      "material": "Materiał",
+      "area": "Powierzchnia dachu",
+      "duration": "Czas na budowie"
+    },
+    "cta": {
+      "label": "Zobacz wszystkie realizacje",
+      "href": "/work/"
+    }
+  },
+  "warranty": {
+    "title": "Gwarancja, którą mają Państwo na piśmie",
+    "lead": "Nie chcemy, żeby musieli Państwo ufać nam na słowo. Wszystko, co obiecujemy, zapisujemy w umowie i wycenie.",
+    "points": [
+      {
+        "title": "15 lat gwarancji na robociznę",
+        "text": "Gwarancja na piśmie na wykonane prace, bez dopisków. Gwarancję producenta materiału otrzymują Państwo osobno."
+      },
+      {
+        "title": "Pisemna wycena bez ukrytych kosztów",
+        "text": "Przed podpisaniem otrzymują Państwo zakres, materiał i cenę. Zmiany zakresu zatwierdzają Państwo na piśmie, zanim je wykonamy."
+      },
+      {
+        "title": "Materiały z gwarancją producenta",
+        "text": "Pracujemy na sprawdzonych markach, z kartą gwarancyjną i dokumentami zakupu."
+      },
+      {
+        "title": "Sprzątanie i wywóz starego pokrycia",
+        "text": "Zostawiamy posesję czystą. Stare pokrycie wywozimy na legalne składowisko, a Państwo otrzymują dokument."
+      }
+    ],
+    "materials": {
+      "title": "Materiały, z którymi pracujemy",
+      "brands": [
+        "dachówka ceramiczna i betonowa",
+        "blachodachówka",
+        "blacha na rąbek",
+        "papa termozgrzewalna",
+        "membrany dachowe",
+        "rynny stalowe i aluminiowe"
+      ]
+    },
+    "years": "15",
+    "yearsLabel": "lat gwarancji na robociznę, na piśmie"
+  },
+  "process": {
+    "title": "Od oględzin do odbioru dachu",
+    "lead": "Pięć kroków, jeden kontakt i cena, którą znają Państwo przed rozpoczęciem prac.",
+    "steps": [
+      {
+        "title": "Oględziny i pomiar",
+        "text": "Przyjeżdżamy na miejsce, sprawdzamy dach z zewnątrz i od strony poddasza, a potem mierzymy połać.",
+        "time": "w 2 dni robocze"
+      },
+      {
+        "title": "Wycena pisemna",
+        "text": "Otrzymują Państwo zakres, materiał i cenę na piśmie. Jeśli coś jest niejasne, dzwonimy i wyjaśniamy.",
+        "time": "w 48 h"
+      },
+      {
+        "title": "Termin i zamówienie materiałów",
+        "text": "Ustalamy termin, zamawiamy materiał i mówimy, kiedy ekipa pojawi się u Państwa.",
+        "time": "zwykle 1 do 3 tygodni"
+      },
+      {
+        "title": "Montaż",
+        "text": "Ekipa pracuje według harmonogramu. Na koniec każdego dnia sprzątamy teren i mówimy, co zostało do zrobienia.",
+        "time": "zwykle 2 do 10 dni"
+      },
+      {
+        "title": "Odbiór i gwarancja",
+        "text": "Razem sprawdzamy wykonanie, przekazujemy dokumenty i gwarancję na piśmie.",
+        "time": "w dniu zakończenia"
+      }
+    ]
+  },
+  "testimonials": {
+    "title": "Co mówią klienci",
+    "score": "4,9",
+    "count": "127",
+    "sourceLabel": "opinii w Google",
+    "photo": { "src": "/images/demo/team.webp", "alt": "Ekipa Ridge Dachy w kaskach i szelkach przy firmowym busie na budowie" },
+    "items": [
+      {
+        "name": "Marek K.",
+        "town": "Tyczyn",
+        "date": "wrzesień 2025",
+        "rating": 5,
+        "service": "Wymiana pokrycia",
+        "text": "Dach wymieniliśmy w sześć dni, a ekipa po sobie sprzątała. Kwota w umowie zgadzała się co do złotówki, bez niespodzianek na końcu."
+      },
+      {
+        "name": "Anna W.",
+        "town": "Łańcut",
+        "date": "czerwiec 2025",
+        "rating": 5,
+        "service": "Blachodachówka",
+        "text": "Zadzwoniłam w czwartek, oględziny były w poniedziałek, a wycena przyszła w ciągu 48 godzin. Kierownik pokazał mi każdy element przed odbiorem."
+      },
+      {
+        "name": "Jan S.",
+        "town": "Krosno",
+        "date": "marzec 2026",
+        "rating": 5,
+        "service": "Naprawy i przeglądy",
+        "text": "Przeciek, który męczył nas od dwóch zim, znaleźli w godzinę. Naprawa była porządna, a gwarancja jest na piśmie."
+      },
+      {
+        "name": "Ewa P.",
+        "town": "Dębica",
+        "date": "kwiecień 2026",
+        "rating": 5,
+        "service": "Dach płaski",
+        "text": "Garaż z papą zrobiony w dwa dni. Dostałam zdjęcia z każdego etapu, a rachunek zgadzał się z wyceną."
+      },
+      {
+        "name": "Piotr B.",
+        "town": "Rzeszów",
+        "date": "październik 2025",
+        "rating": 4,
+        "service": "Rynny i obróbki",
+        "text": "Rynny założone równo, ze spadkiem. Jedną drobną rzecz poprawili po kilku tygodniach, bez dyskusji i bez dodatkowych kosztów."
+      }
+    ]
+  },
+  "contact": {
+    "title": "Telefon albo wiadomość",
+    "lead": "Odpowiadamy w ciągu jednego dnia roboczego. Jeśli dach przecieka teraz, prosimy dzwonić od razu, to najszybsza droga.",
+    "phoneLabel": "Telefon",
+    "emailLabel": "E-mail",
+    "addressLabel": "Adres",
+    "hoursLabel": "Godziny pracy",
+    "hours": [
+      {
+        "days": "Pon. do pt.",
+        "time": "7:00 do 17:00"
+      },
+      {
+        "days": "Sob.",
+        "time": "8:00 do 13:00"
+      }
+    ],
+    "area": "Rzeszów i 60 km wokół: Łańcut, Strzyżów, Ropczyce, Krosno, Dębica, Jasło",
+    "formTitle": "Opis zlecenia"
+  }
+}

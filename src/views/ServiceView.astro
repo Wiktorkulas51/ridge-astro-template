@@ -1,0 +1,39 @@
+---
+import Layout from '@layouts/Layout.astro';
+import PageHeader from '@components/ridge/PageHeader.astro';
+import ServiceDetail from '@components/ridge/ServiceDetail.astro';
+import ProcessSlope from '@components/ridge/ProcessSlope.astro';
+import ContactBlock from '@components/ridge/ContactBlock.astro';
+import { getContent } from '@data';
+import { getLocale } from '@/i18n/config';
+import { routePath } from '@/i18n/routes';
+
+// Każda usługa ma własną stronę w treści, a wszystkie korzystają z jednego układu.
+const serviceViews = {
+  'service-one': 'servicesServiceOnePage',
+  'service-two': 'servicesServiceTwoPage',
+  'service-three': 'servicesServiceThreePage',
+} as const;
+
+interface Props {
+  service: keyof typeof serviceViews;
+}
+
+const locale = getLocale(Astro);
+const content = getContent(locale);
+const { servicesPage } = content;
+const page = content[serviceViews[Astro.props.service]];
+---
+
+<Layout title={page.seo.title} description={page.seo.description}>
+  <PageHeader
+    title={page.hero.title}
+    lead={page.hero.lead}
+    image={page.hero.image}
+    facts={page.hero.facts}
+    crumbs={[{ label: servicesPage.label, href: routePath('services', locale) }, { label: page.label }]}
+  />
+  <ServiceDetail page={page} />
+  <ProcessSlope />
+  <ContactBlock />
+</Layout>

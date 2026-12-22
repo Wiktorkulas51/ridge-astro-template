@@ -1,0 +1,32 @@
+{
+  "seo": {
+    "title": "Roofing Services in Rzeszów | Roofs, Gutters, Roof Windows",
+    "description": "Roof replacement, repairs, gutters and roof windows in Rzeszów and the Podkarpackie region. Prices from, and a written quote within 48 hours."
+  },
+  "label": "Services",
+  "heroImage": {
+    "alt": "Finished roof after a full replacement"
+  },
+  "tagline": "Services",
+  "title": "Roof, gutters and roof windows from one crew.",
+  "lead": "Pick one job or several. Each one starts with an inspection and a written quote.",
+  "intro": "Three service groups follow. Each has its own page with the scope of work, a materials table and answers to common questions.",
+  "sections": [
+    {
+      "heading": "Roof replacement",
+      "body": "A new roof from the battens up: membrane, tiles or metal roofing, flashings and the clean-up."
+    },
+    {
+      "heading": "Roof repairs",
+      "body": "Leaks, damaged tiles and chimney flashings. We find the cause first, fix it and document the work."
+    },
+    {
+      "heading": "Gutters and roof windows",
+      "body": "Gutters sized for your roof, metal flashings and roof windows fitted with a watertight kit."
+    }
+  ],
+  "cta": {
+    "label": "Free quote",
+    "href": "/contact/"
+  }
+}

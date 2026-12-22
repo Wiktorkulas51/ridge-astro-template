@@ -1,0 +1,57 @@
+---
+// O nas: historia w wierszach obok liczb, potem zespół na dużym zdjęciu ze skosem i trzy zasady.
+// Liczby są faktami z treści (dachy, lata gwarancji, ekipa, czas wyceny), nie ozdobą.
+import { getContent } from '@data';
+import { getLocale } from '@/i18n/config';
+import RidgeIcon from './RidgeIcon.astro';
+import { keepShortWords } from '@utils/typography';
+
+const locale = getLocale(Astro);
+const { aboutPage: page } = getContent(locale);
+const icons = ['ruler', 'shield', 'check'] as const;
+---
+
+<section class="rg-story">
+  <div class="rg-wrap rg-story__grid">
+    <div class="rg-story__rows">
+      {page.sections.map((section) => (
+        <div class="rg-story__row">
+          <h2 class="rg-h3">{section.heading}</h2>
+          <p>{keepShortWords(section.body)}</p>
+        </div>
+      ))}
+    </div>
+    <dl class="rg-story__facts">
+      {page.facts.map((fact) => (
+        <div>
+          <dt class="rg-display rg-num">{fact.value}</dt>
+          <dd>{fact.label}</dd>
+        </div>
+      ))}
+    </dl>
+  </div>
+</section>
+
+<section class="rg-team">
+  <div class="rg-team__media">
+    <img src={page.team.image.src} alt={page.team.image.alt} width="1536" height="1024" loading="lazy" decoding="async" />
+  </div>
+  <div class="rg-wrap rg-team__body">
+    <h2 class="rg-h2">{keepShortWords(page.team.title)}</h2>
+    <p class="rg-lead">{keepShortWords(page.team.text)}</p>
+  </div>
+</section>
+
+<section class="rg-values">
+  <div class="rg-wrap">
+    <ul class="rg-values__list">
+      {page.values.map((value, index) => (
+        <li class="rg-warranty__point">
+          <span class="rg-warranty__icon"><RidgeIcon name={icons[index % icons.length]} size={22} /></span>
+          <h2 class="rg-h3">{value.title}</h2>
+          <p>{keepShortWords(value.text)}</p>
+        </li>
+      ))}
+    </ul>
+  </div>
+</section>

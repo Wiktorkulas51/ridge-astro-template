@@ -1,0 +1,25 @@
+{
+  "fullName": "Ridge Dachy Sp. z o.o.",
+  "name": "Ridge Roofing",
+  "branding": {
+    "icon": "leaf",
+    "font": "Bebas Neue, Manrope",
+    "tagline": "Roofing and sheet metal work in Rzeszów and the Podkarpackie region.",
+    "logoImage": "/assets/placeholders/logo-placeholder.svg",
+    "favicon": "/favicon.svg",
+    "logoSuffix": "Logo"
+  },
+  "tagline": "Roofing and sheet metal work in Rzeszów and the Podkarpackie region.",
+  "email": "kontakt@ridge-dachy.pl",
+  "phone": "+48 17 853 42 16",
+  "address": "ul. Kasztanowa 12",
+  "zipCode": "35-001",
+  "city": "Rzeszów, Poland",
+  "hours": "Monday to Friday, 7:00 AM to 5:00 PM. Saturday, 8:00 AM to 1:00 PM.",
+  "socials": {
+    "instagram": "https://instagram.com/",
+    "linkedin": "https://linkedin.com/"
+  },
+  "nip": "813-427-15-90",
+  "demoNotice": "Roofing and roof repairs in the Rzeszów region."
+}
